@@ -1,0 +1,1423 @@
+v1	1798890896
+L	Conquerors of Wraeclast
+Ab Aeterno	Grand Cuisses	0.02346	521	0,-39.79,-50.76,-26.57,-45.12
+Ab Aeterno	Runemastered Grand Cuisses	1.02	12	0,0,0,-48.94
+Abyssus	Goliath Greathelm	0.0546	3767	0,39.68,84.22,-15.69,64.76
+Abyssus	Runemastered Goliath Greathelm	1	36	0,121.9,4.83,4.83
+Adonia's Ego	Siphoning Wand	0.01194	3736	0,-2.67,-67.09,23.87,-45.91,-32.99,-71.04
+Aegis Aurora	Deified Crest Shield	0.05513	3234	0,-46.12,-28.95,-29.41,-35.84
+Aegis Aurora	Runemastered Deified Crest Shield	1	38	0,-59.95,-56.52,-56.52,-56.52
+Against the Darkness	Time-Lost Diamond	5	2547	0,5.02,-8.72,25.54,12.14,40.85
+Agnar	Runemastered Vampiric Longsword	2.1	887	0,-20.41,-26.37,-15.39,-6.58,-1.2,-29.84
+Agnar	Vampiric Longsword	3	4848	0,0,-16.44,-6.37,3.59,-11.08,0
+Ako's Answer	Barrier Quarterstaff	0.00299	1903	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Alkem Eira	Blazon Crest Shield	0.00254	4526	0,-11.54,-5.13,-14.1,225.6
+Alkem Eira	Runemastered Blazon Crest Shield	0.044	16	0,8.28,42.81,-18.06,2.92
+Alpha's Howl	Plumed Cap	0.1654	4414	0,35.35,78.51,34.55,-3.28
+Alpha's Howl	Runemastered Plumed Cap	0.991	85	0,-2.6,-13.89,-41.76
+Amor Mandragora	Changeling Talisman	0.0037	10173	0,-11.39,-27.22,-18.67,-11.71,-12.66,17.09
+Amor Mandragora	Runeforged Changeling Talisman	0.08958	82	0,-2.67,-38.06,-25.68,-16.25,7.83,-56.55
+Ancestral Arbalest	Piercing Crossbow	0.01194	1385	0,-33.44,-13.95,-31.38,-11.65,-12.44,-5.39
+Ancestral Arbalest	Runeforged Piercing Crossbow	0.651	17	0,-20.98,-25.9,3.64,3.64,-5.55,-32.53
+Andvarius	Gold Ring	0.1095	3447	0,30.17,61.45,104,-4.69,56.78,-11.52
+Anoint in Blood	Irradiated Tablet	3	992	0,398.4,896.8,933,896.8,647.6
+Apep's Supremacy	Runemastered Voodoo Focus	0.4528	34	0,14.37,-3.44,-39.81
+Apep's Supremacy	Voodoo Focus	0.00298	1523	0,5.07,-0.72,-2.17,7.97
+Apron of Emiran	Hermit Garb	0.00254	7013	0,3.62,-2.17,13.77,-7.97
+Apron of Emiran	Runemastered Hermit Garb	0.3032	83	0,113.8,182,77.34
+Arakaali's Gift	Antidote Charm	0.00301	7904	0,-8.25,-3.78,-6.87,-0.69,3.44
+Arvil's Wheel	Hardwood Targe	0.00293	9636	0,3.62,-2.17,127.5,6.16
+Arvil's Wheel	Runemastered Hardwood Targe	0.3032	61	0,26.53,44.41,-20.3
+Ashcaller	Searing Wand	0.03285	6903	0,-32.7,-28.63,-16.15,-76.62,-53.66,-44.91
+Ashrend	Pathfinder Coat	0.00293	1501	0,3.62,-2.17,13.77,6.16
+Ashrend	Runemastered Pathfinder Coat	0.1152	20	0,-0.88,11.36,-49.06
+Asphyxia's Wrath	Broadhead Quiver	0.05513	2941	0,7.75,-37.17,-34.24,28.33
+Assailum	Closed Helm	0.01173	2192	0,-23.39,-27.68,12.14,4.73
+Astramentis	Stellar Amulet	0.9855	5215	0,-33.92,-36.95,-20.68,-25.57,-24.36,-37.81
+Atsak's Sight	Runemastered Veiled Mask	0.1091	97	0,18.41,42.81,-14.92
+Atsak's Sight	Veiled Mask	0.00376	8750	0,9.48,6.47,-8.62,62.07
+Atziri's Acuity	Moulded Mitts	0.0176	3084	0,151.4,-37.45,-65.91,-68.14
+Atziri's Acuity	Runemastered Moulded Mitts	0.298	65	0,43.86,234.2,-0.4
+Atziri's Contempt	Pronged Spear	0.01493	8166	0,-2.67,-34.17,-71.99,-39.15,-6.18,-63.79
+Atziri's Disdain	Gold Circlet	0.00254	11905	0,3.45,-68.1,-4.74,9.48
+Atziri's Disdain	Runemastered Gold Circlet	0.3578	60	0,-5.02,75.37,46.85
+Atziri's Rule	Reflecting Staff	0.00299	3225	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Atziri's Splendour	Runemastered Sacrificial Regalia	0.3336	36	0,3.95,55.95,-47.98
+Atziri's Splendour	Sacrificial Regalia	0.0149	8711	0,3.8,-52.1,-46.05
+Atziri's Step	Cinched Boots	0.01173	9216	0,-21.43,-28.3,-13.74,7.42
+Atziri's Step	Runemastered Cinched Boots	0.7828	23	0,21.61,2.46,3.22,-4.8
+Aurseize	Layered Gauntlets	0.00293	1428	0,-47.36,-83.44,-80.74,-82.02
+Aurseize	Runemastered Layered Gauntlets	0.1395	22	0,-37.58,-56.94,-85.53
+Beacon of Azis	Solar Amulet	0.00235	10678	0,-9.87,-18.75,-73.68,-19.41,-23.03,-22.7
+Beetlebite	Runemastered Threaded Shoes	0.2728	68	0,-16.62,-10.75,-20.23
+Beetlebite	Threaded Shoes	0.00298	8864	0,5.07,-2.17,7.97
+Beira's Anguish	Dousing Charm	0.01203	5717	0,9.95,-3.84,-6.86,-0.69,-17.43
+Belly of the Beast	Explorer Armour	0.00587	5715	0,2.14,92.86,68.21,4.82
+Belly of the Beast	Runemastered Explorer Armour	0.3859	89	0,8.28,-28.6,-29.06,-9.73
+Belmund's Bandolier	Loaded Belt	0.00901	5160	0,-9.76,-15.59,-10.07,16.22,18.13,-4.45
+Belmund's Bane	Winged Dagger	1.52	4672	0,0,-25,-13.31,-31.08,-50,-62.02
+Benevolence	Commander Sword	0.868	8091	0,-7.53,-22.58,-25.68,-51.15,-1.15,-47.37
+Berek's Grip	Two-Stone Ring	0.219	5102	0,13.89,13.02,22.38,19.13,51.33,-11.52
+Berek's Pass	Two-Stone Ring	0.1095	3630	0,-2.38,-12.73,22.38,42.96,22.06,32.73
+Berek's Respite	Two-Stone Ring	0.1956	3750	0,-2.38,-12.73,22.38,42.96,-9.2,137.1
+Beyond Reach	Visceral Quiver	0.00368	1515	0,-7.97,-10.51,-2.17,33.33
+Bijouborne	Double Belt	0.006	7293	0,-9.55,-15.61,71.02,-12.74,70.7,91.08
+Birth of Fury	Runemastered Stone Greaves	0.1637	150	0,8.28,14.25,-23.42
+Birth of Fury	Stone Greaves	0.00298	9495	0,9.48,6.03,28.45
+Birthright Buckle	Wide Belt	0.00074	20928	0,-9.87,-18.75,-16.45,-19.41,-75,-75.66
+Bitterbloom	Feathered Robe	0.00075	6371	0,-11.54,-5.13,-14.1,-3.85
+Bitterbloom	Runemastered Feathered Robe	0.05513	18	0,24.02,99.17,46.68,107.9
+Black Sun Crest	Runemastered Wrapped Greathelm	0.0298	106	0,18.41,-37.5,-30.29
+Black Sun Crest	Wrapped Greathelm	0.00067	15682	0,11.11,2.78,2.78,-6.94
+Blackbraid	Fur Plate	0.02346	6632	0,-8.04,-23.83,-43.91,-16.18
+Blackbraid	Runeforged Fur Plate	0.2756	124	0,8.28,42.81,41.87,28.96
+Blackflame	Amethyst Ring	0.1642	9110	0,-34.92,-67.71,-18.42,-52.35,81.55,32.73
+Blackgleam	Fire Quiver	0.00254	6702	0,-11.54,-5.13,-14.1,225.6
+Blackheart	Iron Ring	0.00901	8920	0,-9.76,-15.59,49.84,16.22,-10.29,-4.45
+Blistering Bond	Ruby Ring	0.00327	4259	0,-6.58,-13.16,-16.45,-19.41,-5.26,7.57
+Blood Price	Fierce Greathelm	0.1103	9125	0,7.75,-25.86,323.5,156.7
+Blood Price	Runemastered Fierce Greathelm	0.4852	469	0,-3.63,28.53,13.5
+Blood of the Warrior	Gargantuan Life Flask	0.00301	8874	0,83.19,-3.95,-53.52,-50.43,-48.37
+Bloodbarrier	Iron Buckler	0.00293	995	0,3.62,-2.17,13.77,6.16
+Bloodbarrier	Runemastered Iron Buckler	0.2305	19	0,8.28,47.57,-10.15
+Blueflame Bracers	Goldcast Cuffs	0.00587	8356	0,3.62,-2.17,241.3,112.7
+Blueflame Bracers	Runemastered Goldcast Cuffs	0.2426	615	0,-22.66,-79.6,-18.93
+Bluetongue	Runeforged Shortsword	0.08928	77	0,-2.67,-22.58,-38.07,-30.21,-55.07,-45.86
+Bluetongue	Shortsword	0.00299	8396	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Bonemeld	Gold Amulet	0.00235	12915	0,-9.87,-18.75,-16.45,-19.41,-27.3,-22.7
+Bones of Ullr	Lattice Sandals	0.02904	14049	0,10.77,46.09,-39.91,-30.51
+Bones of Ullr	Runemastered Lattice Sandals	0.7824	192	0,-1.83,1.47,-20.61
+Brain Rattler	Runeforged Studded Greatclub	0.2712	23	0,-51.33,-6.16,12.61,26.89,14.37,-40.19
+Brain Rattler	Runemastered Studded Greatclub	6.5	6	0,-11.45,-9.76,11.05,-53.47,23.82,951
+Brain Rattler	Studded Greatclub	0.00299	933	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Bramblejack	Runemastered Rusted Cuirass	0.04708	39	0,-27.51,40.45,113
+Bramblejack	Rusted Cuirass	0.00067	7931	0,12.33,1.37,-8.22
+Breath of the Mountains	Sapphire Charm	0.00273	7780	0,-14.44,-12.68,-13.03,-18.31,-3.87
+Briarpatch	Laced Boots	0.00075	6304	0,3.45,6.03,-11.21,-67.67
+Briarpatch	Runemastered Laced Boots	0.1213	28	0,-27.81,-4.8,-5.42
+Briskwrap	Rhoahide Coat	0.00075	12248	0,-5.48,1.37,-8.22,2.74
+Briskwrap	Runemastered Rhoahide Coat	0.06065	58	0,-18.05,-21.45,-29.06
+Bristleboar	Leather Vest	0.00254	10370	0,-5.48,237,202.7,248
+Bristleboar	Runemastered Leather Vest	0.1213	69	0,116.6,42.81,183.7
+Bronzebeard	Horned Crown	0.00075	4848	0,-4.17,2.78,-6.94,4.17
+Bronzebeard	Runemastered Horned Crown	0.0248	20	0,-16.54,-38.13,-41.99
+Brutus' Lead Sprinkler	Morning Star	0.2712	5774	0,-2.67,-17.42,-38.07,-58.13,7.83,-34.21
+Brutus' Lead Sprinkler	Runeforged Morning Star	1	166	0,0.29,0,0,0,0,0
+Brynhand's Mark	Runeforged Wooden Club	0.05425	37	0,-35.11,-31.18,-17.42,-6.94,-40.09,-56.14
+Brynhand's Mark	Runemastered Wooden Club	0.05425	21	0,-34.45,-76.83,-49.44,-71.51,-63.32,-86.57
+Brynhand's Mark	Wooden Club	0.00071	9999	0,-3.85,-14.1,3.85,-3.85,-2.56,-8.97
+Bursting Decay	Unset Ring	19.7	8	0,66.67,33.33,33.33,16.67,50,228.3
+Bushwhack	Lizardscale Boots	0.00254	15101	0,3.45,-0.86,-4.74,9.48
+Bushwhack	Runemastered Lizardscale Boots	0.182	112	0,8.28,11.39,-14.88
+Byrnabas	Wide Belt	0.05475	10405	0,-2.38,43.65,22.38,42.96,81.6,-33.64
+Cadiro's Gambit	Primed Quiver	0.3588	1498	0,-44.07,22.94,-2.3,44.5
+Caged Mammoth	Runemastered Titan Mitts	0.1637	31	0,-13.26,0.93,-7.06
+Caged Mammoth	Titan Mitts	0.00376	7511	0,9.48,6.03,62.07
+Calgyra's Arc	Ornate Buckler	0.00075	4404	0,-4.17,2.78,-6.94,4.17
+Calgyra's Arc	Runemastered Ornate Buckler	0.06149	12	0,112.2,42.9,49.1
+Call of the Brotherhood	Topaz Ring	0.003	8997	0,-9.55,-15.61,-19.11,-12.74,-8.28,-4.46
+Candlemaker	Runemastered Sombre Gloves	0.2728	120	0,51.59,125.6,27.63
+Candlemaker	Sombre Gloves	0.1091	10429	0,-25.09,25.66,464.5
+Carnage Heart	Amber Amulet	0.01201	3101	0,-24.72,-43.66,-26.53,-27.32,-25.2,-36.29
+Carrion Call	Engraved Focus	0.00254	7205	0,-4.76,-2.38,-12.3,0.79
+Carrion Call	Runemastered Engraved Focus	0.1076	29	0,7.92,90.41,12.03,-0.65
+Cat O' Nine Tails	Utility Belt	0.00235	4299	0,-9.87,-18.75,-16.45,-19.41,-23.03,-22.7
+Chainsting	Hunting Spear	0.00394	4543	0,-6.98,-23.59,-14.62,-15.28,-8.31,30.9
+Chainsting	Runeforged Hunting Spear	0.1628	22	0,-41.6,-58.86,33.78,56.33,43.78,-21.05
+Chernobog's Pillar	Blacksteel Tower Shield	0.1103	7500	0,-64.08,-5.26,-6.04,-14.45
+Chernobog's Pillar	Runemastered Blacksteel Tower Shield	1.38	74	0,0,-11.78,34.64,-31.09
+Chober Chaber	Leaden Greathammer	0.0037	9672	0,-5.72,-76.43,-73.06,-75.42,-27.27,24.58
+Chober Chaber	Runeforged Leaden Greathammer	0.05425	178	0,-2.67,28.81,23.87,39.58,79.72,31.58
+Choir of the Storm	Jade Amulet	0.01201	2401	0,-9.76,-43.69,-10.07,525.3,19.62,27.36
+Clear Skies	Delirium Tablet	0.01206	9913	0,-48,-47.15,-50.11,-47.15,-55.43
+Cloak of Defiance	Havoc Raiment	0.00293	5721	0,-31,59.59,-24.25,-64.66
+Cloak of Defiance	Runemastered Havoc Raiment	0.837	30	0,85.34,124.9,88.25
+Cloak of Flame	Runemastered Silk Robe	1	23	0,-30.56,-34.68,0
+Cloak of Flame	Silk Robe	0.05456	3735	0,18.41,171.4,27.63
+Coat of Red	Chain Mail	0.00075	8412	0,-11.54,215.4,-41.03,-3.85
+Coat of Red	Runemastered Chain Mail	0.02933	44	0,-33.1,18.9,-30.97,-31.39
+Collapsing Horizon	Aeonic Quarterstaff	0.05425	2364	0,-2.67,-48.37,-38.07,-30.21,-18.77,-34.21
+Constricting Command	Runemastered Viper Cap	0.9657	75	0,-46.23,-35.53,-48.07
+Constricting Command	Viper Cap	0.2099	4359	0,86.97,95.73,165.6,158.4
+Controlled Metamorphosis	Diamond	1.06	2863	0,27.69,0,28.2,0,6.32
+Cornathaum	Heavy Crown	0.03784	1563	0,8.28,42.81,10.13,-11.49
+Cornathaum	Runemastered Heavy Crown	0.182	14	0,-54.88,102.3,-40.89
+Corona of the Red Sun	Runemastered Warrior Greathelm	0.1637	54	0,18.41,42.81,-4.28
+Corona of the Red Sun	Warrior Greathelm	0.00376	10999	0,-64.66,-68.1,-8.62,62.07
+Corpsewade	Iron Greaves	0.00254	8275	0,73.91,78.26,60.14,84.06
+Corpsewade	Runemastered Iron Greaves	0.1759	77	0,8.28,42.81,37.14
+Cospri's Will	Assassin Garb	0.00587	3915	0,2.14,-35.71,-25.24,-30.12
+Cospri's Will	Runemastered Assassin Garb	1	61	0,0,-39.56,0,0
+Couture of Crimson	Gilded Vestments	0.00293	2290	0,2.14,-3.57,12.14,4.64
+Couture of Crimson	Runemastered Gilded Vestments	1	25	0,1.7,1.7,1.7
+Coward's Legacy	Mail Belt	0.1095	5822	0,-51.19,-51.56,22.38,-28.52,81.55,32.73
+Cracklecreep	Ruby Ring	0.003	11395	0,-9.55,-15.61,-9.87,-12.74,-8.28,-4.46
+Cradle of Blood	Anemic Flask	1	6127	0,-10.34,-2.3,-4.07,-14.7,-42.64
+Crest of Ardura	Jingling Crest Shield	0.00587	10277	0,-22.35,-26.7,-43.17,-46.88
+Crest of Ardura	Runemastered Jingling Crest Shield	0.5944	108	0,9.01,34.18,-6.69
+Crown of Eyes	Runemastered Vermeil Circlet	0.814	51	0,0,0,-18.6
+Crown of Eyes	Vermeil Circlet	0.2173	5588	0,22.18,70.54,15.71,-12.59
+Crown of Thorns	Runemastered Twig Circlet	0.03218	27	0,-83.74,-75.38,-62.36
+Crown of Thorns	Twig Circlet	0.00067	11460	0,13.89,2.78,2.78,-6.94
+Crown of the Pale King	Cultist Crown	0.00254	6065	0,-4.76,-64.29,-73.41,0.79
+Crown of the Pale King	Runemastered Cultist Crown	0.1027	31	0,19.11,109.4,75.81,-19.95
+Crown of the Victor	Iron Crown	0.02933	2107	0,8.28,-36.87,-26.57,-31.39
+Crown of the Victor	Runemastered Iron Crown	0.1759	60	0,12.01,-37.74,41.86
+Cruel Hegemony	Overseer Tablet	0.05596	3704	0,49.18,161.4,191,56.86,923
+Cursecarver	Acrid Wand	0.00394	9704	0,229.4,-17.65,-4.71,-11.76,149.4,363.5
+Daevata's Wind	Runeforged War Spear	0.1628	57	0,-7.79,-18.5,-35.51,-50.71,89.19,3.88
+Daevata's Wind	War Spear	0.00392	6366	0,-11.76,-17.65,202.4,200,224.7,361.2
+Daresso's Defiance	Gladiator Armour	0.00075	12422	0,-70.64,-68.51,-71.49,-68.09
+Daresso's Defiance	Runemastered Gladiator Armour	0.1213	64	0,8.28,7.11,-29.06
+Darkness Enthroned	Fine Belt	0.003	19094	0,-54.78,-57.8,-54.94,-17.2,-55.1,-52.23
+Darkray Vectors	Braced Sabatons	0.00293	2080	0,2.14,-3.57,12.14,4.64
+Darkray Vectors	Runemastered Braced Sabatons	0.4135	46	0,-19.19,47.07,58.81,-27.82
+Death Articulated	Ornate Gauntlets	1.93	129	0,0.17,0.17,0.17,-3.36
+Death Rush	Emerald Ring	0.003	5030	0,-9.55,-15.61,79.94,-12.74,-10.19,-4.46
+Death's Hand	Clasped Sceptre	0.0037	8986	0,-6.98,-35.22,-73.42,-75.75,-64.12,22.92
+Death's Harp	Dualstring Bow	0.00299	1965	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Death's Harp	Runeforged Dualstring Bow	0.3309	22	0,-30.48,-63.13,-7.98,11.67,-8.85,-42.67
+Deathblow	Doubled Gauntlets	0.0088	3535	0,-31.9,-3.57,12.14,4.76
+Deathblow	Runemastered Doubled Gauntlets	0.2977	25	0,99.24,179.9,41.87,39.27
+Deathrattle	Runemastered Twig Focus	0.1637	21	0,39.05,-32.92,-10.08
+Deathrattle	Twig Focus	0.00376	6528	0,9.48,6.47,-8.62,62.07
+Decree of Acuity	Ancient Visor	0.01466	5652	0,237,221.3,232.6,74.52
+Decree of Acuity	Runemastered Ancient Visor	0.5513	59	0,-18.37,-53.62,-35.61,-0.8
+Decree of Flight	Ancient Leggings	0.05513	3700	0,2.18,-67.29,267.4,233.9
+Decree of Flight	Runemastered Ancient Leggings	0.9827	55	0,-0.28,-0.84,19.17,-1.73
+Decree of Loyalty	Ancient Mail	0.00384	4038	0,2.14,-3.57,47.14,37.14
+Decree of Loyalty	Runemastered Ancient Mail	0.1654	22	0,-30.26,-32.64,-42.58,-52.55
+Defiance of Destiny	Jade Amulet	0.2181	8316	0,17.15,15.56,35.55,42.96,45.24,5.75
+Deidbell	Elite Greathelm	0.00075	6020	0,-11.54,-5.13,-14.1,-3.85
+Deidbell	Runemastered Elite Greathelm	0.04663	34	0,23.74,2.01,1.34,-22.09
+Demon Stitcher	Intricate Gloves	0.00075	6972	0,0,2.78,-6.94,4.17
+Demon Stitcher	Runemastered Intricate Gloves	0.1213	41	0,-17.45,24.25,13.85
+Dionadair	Runemastered Splintered Tower Shield	0.01311	13	0,-84.61,-81.05,-69.33
+Dionadair	Splintered Tower Shield	0.00067	6902	0,13.89,2.78,-6.94
+Doedre's Damning	Lazuli Ring	0.01201	2783	0,35.51,26.75,75.48,-12.74,-10.19,91.24
+Doedre's Tenure	Runemastered Stitched Gloves	0.08553	75	0,-27.81,-6.32,-33.31
+Doedre's Tenure	Stitched Gloves	0.00298	12250	0,9.48,6.03,28.45
+Doomfletch	Composite Bow	0.3255	1007	0,-16.57,-48.37,41.56,-0.3,-22.98,12.78
+Doomfletch	Runeforged Composite Bow	4	18	0,-16.29,-19.71,-17.42,-5.08,11.42,115.6
+Doomgate	Braced Tower Shield	0.00075	8850	0,-11.54,-5.13,-14.1,-3.85
+Doomgate	Runemastered Braced Tower Shield	0.05513	39	0,-7.96,-16.51,-29.06,-35.52
+Doryani's Prototype	Runemastered Scale Mail	0.4427	14	0,30.53,9.55,41.87
+Doryani's Prototype	Scale Mail	0.00298	1727	0,109.8,95.65,7.97
+Double Vision	Dyad Crossbow	0.00071	10616	0,-11.76,-21.18,-4.71,-11.76,-10.59,-16.47
+Double Vision	Runeforged Dyad Crossbow	0.2712	34	0,-25.57,-49.4,-39.28,-72.63,-11.9,-35.5
+Double Vision	Runemastered Dyad Crossbow	0.217	64	0,26.53,34.19,65.15,86.11,139.6,75.44
+Dreadfist	Bolstered Mitts	0.00254	8328	0,13.49,7.14,-12.3,0.79
+Dreadfist	Runemastered Bolstered Mitts	0.1654	55	0,140.6,89.49,-25.12,7.47
+Dreadroar	Bloodstone Amulet	0.003	5159	0,-9.55,-15.61,-9.87,-12.74,-10.19,-4.46
+Dream Fragments	Sapphire Ring	0.2135	3211	0,61.08,-19.27,22.38,10.67,21.07,-13.73
+Dreamer's Benediction	Runemastered Spiral Wraps	0.1091	32	0,-14.92,-29.87,-77.21
+Dreamer's Benediction	Spiral Wraps	0.00298	10255	0,5.07,-2.17,7.97
+Drillneck	Penetrating Quiver	0.00557	8274	0,3.62,-2.17,127.5,101.8
+Duality	Runemastered Warding Quarterstaff	0.1085	1689	0,-63.5,-9.68,-22.58,-47.66,-33.06,-67.11
+Duality	Warding Quarterstaff	0.02687	8537	0,-11.28,-31.18,-8.49,41.32,160.9,70.28
+Dunkelhalt	Leather Buckler	0.00254	7444	0,-0.69,69.66,-8.28,75.17
+Dunkelhalt	Runemastered Leather Buckler	0.06065	24	0,-89.74,57.08,-52.71
+Dusk Vigil	Ashen Staff	0.0037	14027	0,-6.98,-23.59,-14.62,-15.28,-29.57,22.92
+Duskblight	Bold Sabatons	0.00254	22076	0,2.14,-3.57,12.14,-9.29
+Duskblight	Runemastered Bold Sabatons	0.441	87	0,8.28,42.81,40.45,3.17
+Dustbloom	Runemastered Studded Vest	0.06109	42	0,23.76,1.8,-7.84
+Dustbloom	Studded Vest	0.00067	9855	0,13.89,2.78,-6.94
+Earthbound	Voltaic Staff	0.0037	9269	0,229.4,-21.18,202.4,-11.76,154.1,335.3
+Edge of Confluence	Arced Blade	0.00299	6684	0,-6.98,-23.59,-14.62,-15.28,-29.57,-0.66
+Edge of Confluence	Runeforged Arced Blade	0.3201	58	0,-32.29,-24.6,7.71,-7.75,-6.23,-32.49
+Edyrn's Tusks	Iron Cuirass	0.00289	12191	0,3.45,16.38,35.34,24.57
+Edyrn's Tusks	Runemastered Iron Cuirass	0.03139	170	0,-14.26,13.08,-70.93
+Effigy of Cruelty	Antler Focus	0.00293	1489	0,2.14,-3.57,12.14,4.64
+Effigy of Cruelty	Runemastered Antler Focus	0.1654	29	0,-53.06,-80.56,-79.5,-88.82
+Elevore	Hunter Hood	0.0088	1870	0,156.2,22.17,13.67,-20.36
+Elevore	Runemastered Hunter Hood	0.9098	42	0,1.36,2.13,-7.79
+Elysium	Sickle Sword	0.00299	15299	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Empire's Grasp	Runemastered Titan Mitts	0.1034	28	0,-14.33,-0.52,-21.18
+Empire's Grasp	Titan Mitts	0.00376	6291	0,252.8,219.4,422.2
+Enezun's Charge	Volatile Wand	0.00071	7033	0,-11.76,-21.18,-4.71,-11.76,-10.59,-16.47
+Enfolding Dawn	Pilgrim Vestments	0.00293	9504	0,3.62,-2.17,13.77,6.16
+Enfolding Dawn	Runemastered Pilgrim Vestments	0.2426	195	0,49.82,42.81,13.5
+Erian's Cobble	Guarded Helm	0.00143	14259	0,-43.53,6.03,-80.17,-38.36
+Erian's Cobble	Runemastered Guarded Helm	0.03139	66	0,-24.2,-28.6,-63.29
+Ervig's Cane	Druidic Staff	0.00299	3125	0,-10.83,-13.69,-7.96,-11.15,-12.1,-4.78
+Eshtera's Path	Ring	1	260	0,0,-40,-60,-67.33,-80,-80
+Essentia Sanguis	Furtive Wraps	0.03813	5128	0,7.75,-44.09,2.3,-11.24
+Essentia Sanguis	Runemastered Furtive Wraps	1.45	16	0,-5.53,15.32,73.63
+Eventide Petals	Runemastered Veridical Chain	0.104	1244	0,22.65,24.19,22.37,6.3,-6.87,-35.34
+Eventide Petals	Veridical Chain	0.00901	8271	0,60.18,24.58,-33.69,-56.4,-42.8,-64.16
+Evergrasping Ring	Pearl Ring	0.003	8208	0,-9.55,-15.92,-19.11,-12.74,-8.28,-4.46
+Eye of Chayula	Gold Amulet	0.00235	1448	0,-9.87,-18.75,-6.91,-9.87,-7.24,-22.7
+Eyes of the Runefather	Runemastered Venerable Defender	0.01192	356	0,80.77,34.83,48.81
+Eyes of the Runefather	Venerable Defender	0.00298	2009	0,5.07,-0.72,-2.17,7.97
+Ezomyte Peak	Runemastered Soldier Greathelm	0.05401	45	0,8.28,19.95,-36.83
+Ezomyte Peak	Soldier Greathelm	0.00067	10872	0,12.33,1.37,-8.22
+Facebreaker	Runemastered Stocky Mitts	0.133	37	0,-36.31,-26.32,-67.89
+Facebreaker	Stocky Mitts	0.0295	3004	0,103.6,8.57,18.66
+Fairgraves' Curse	Artillery Bow	0.00071	11509	0,-11.76,-21.18,-4.71,-11.76,-10.59,-16.47
+Feathered Fortress	Crescent Targe	0.00075	7340	0,-11.54,-5.13,-14.1,-3.85
+Feathered Fortress	Runemastered Crescent Targe	0.02933	35	0,-9.16,-14.28,-78.56,-53.42
+Fellflight	Stellar Amulet	0.03002	6448	0,-38.08,-67.83,-39.03,-14.35,-93.02,-27.22
+Fidelio	Runemastered Shaded Mask	0.6111	14	0,-73.05
+Fidelio	Shaded Mask	0.00894	1311	0,4.83,-2.29,7.84
+Fireflower	Solar Amulet	0.2059	5171	0,-0.89,22.94,-9.92,8.85,5.69,26.72
+Fixation of Yix	Stellar Amulet	0.003	14475	0,80.89,-15.61,-9.87,-12.74,-8.28,-4.46
+Flesh Crucible	Diamond	0.2798	5599	0,48.71,14.75,51.34,73.13,38.72
+Font of Power	Omen Sceptre	0.00071	5962	0,-55.88,-60.59,-52.35,-55.88,-55.29,-58.24
+For Utopia	Stone Charm	0.8316	1209	0,28.7,50.82,31.86,100.7,66.89
+Forgotten Warden	Primal Markings	0.00293	15156	0,-48.19,-2.17,13.77,-46.92
+Forgotten Warden	Runemastered Primal Markings	1.9	69	0,9.82,9.82,4.33
+Forsaken Bangle	Amethyst Charm	0.0358	3385	0,-28.4,23.28,46.97,-21.68,-11.91
+Foxshade	Quilted Vest	0.00254	9553	0,3.62,-2.17,13.77,-7.97
+Foxshade	Runemastered Quilted Vest	0.1213	42	0,-32,42.81,41.87
+Freedom of Faith	Ritual Tablet	0.2798	14414	0,6.78,73.03,52.13,30.53,74.31
+From Nothing	Diamond	0.0422	14173	0,-16.29,14.75,51.34,27.62,4.61
+Frostbreath	Runeforged Slim Mace	0.1628	47	0,11.24,-41.01,-46.91,-28.21,2.7,-43.61
+Frostbreath	Slim Mace	0.00071	5530	0,-75.08,-77.74,-73.09,-75.08,-74.75,-76.41
+Fury of the King	Ashbark Talisman	0.05425	4855	0,1.75,-31.19,-35.26,-27.04,21.31,-31.22
+Gamblesprint	Embossed Boots	0.00075	6515	0,-6.76,0,-9.46,1.35
+Gamblesprint	Runemastered Embossed Boots	0.05513	39	0,25.6,-31.46,-43.25,-48.42
+Gatecrasher	Runeforged Sturdy Crossbow	0.05425	306	0,-2.67,3.23,135.3,165.2,259.4,31.58
+Gatecrasher	Sturdy Crossbow	0.00071	14695	0,-70.59,-73.73,-68.24,-70.59,-70.2,-72.16
+Geofri's Sanctuary	Revered Vestments	0.00254	12556	0,3.45,6.03,35.34,9.48
+Ghostmarch	Runemastered Threaded Shoes	0.491	21	0,15.19,42.81,22.19
+Ghostmarch	Threaded Shoes	0.00298	1464	0,5.07,-2.17,7.97
+Ghostwrithe	Runemastered Tattered Robe	0.4386	13	0,2.15,6.43,-3.22
+Ghostwrithe	Tattered Robe	0.00894	1447	0,-24.03,-57.5,-53.1
+Gifts from Above	Prismatic Ring	0.00327	7076	0,-9.55,-15.61,-9.87,-12.74,-8.28,4.14
+Glimpse of Chaos	Runemastered Tribal Mask	0.491	28	0,18.41,344.6,161
+Glimpse of Chaos	Tribal Mask	0.00298	3051	0,5.07,-0.72,-2.17,7.97
+Gloamgown	Elementalist Robe	0.00075	7318	0,-2.7,0,-9.46,1.35
+Gloamgown	Runemastered Elementalist Robe	0.05513	69	0,44.37,-4.8,-5.42,-57.01
+Gloomform	Runemastered Waxed Jacket	0.1091	982	0,-40.8,-28.6,-36.19
+Gloomform	Waxed Jacket	0.00298	15515	0,-7.97,-10.51,-23.19,7.97
+Glowswarm	Lazuli Ring	0.003	7637	0,-9.55,-15.61,-9.87,-12.74,-10.19,-4.46
+Goldrim	Felt Cap	0.03226	4932	0,10.27,45.43,-25.23,-23.15
+Goldrim	Runemastered Felt Cap	0.3275	35	0,-11.77,111.6,41.87
+Goldshaper	Construct Hammer	0.00896	5468	0,-11.25,29,37.24,120.9,31.38,42
+Goregirdle	Plate Belt	0.00901	3115	0,-54.78,-57.8,-10.03,-56.37,-54.14,43.47
+Grand Spectrum	Emerald	9.49	28	0,9.01,52.62,39.63,52.27,106.9
+Grand Spectrum	Ruby	26	173	0,44.47,10.26,5.26,10.26,-31.58
+Grand Spectrum	Sapphire	17	147	0,23.08,23.08,46.15,92.31,30.77
+Grasp of Undeath	Galvanic Wand	0.00071	8352	0,-69.64,-72.87,-67.21,-69.64,-69.23,-71.26
+Gravebind	Rope Cuffs	0.00587	1346	0,3.62,-2.17,-43.12,6.34
+Gravebind	Runemastered Rope Cuffs	0.2305	19	0,44.37,214.2,79.7
+Greed's Embrace	Runemastered Vaal Cuirass	0.2182	28	0,39.31,21.95,50.15
+Greed's Embrace	Vaal Cuirass	0.00298	2180	0,5.07,-0.72,-2.17,7.97
+Greentusk	Runeforged Sanctuary Sword	0.4882	333	0,-30.48,-4.15,14.13,38.58,28.37,-15.41
+Greentusk	Sanctuary Sword	0.05425	25742	0,154.3,169.7,64.64,76.68,839.2,243.8
+Greymake	Brimmed Helm	0.4784	4832	0,17.67,56.92,7.95,145.9
+Greymake	Runemastered Brimmed Helm	0.5513	56	0,19.5,29.94,15.03,16.18
+Grip of Kulemak	Abyssal Signet	0.003	100000	0,-2.38,-3.13,22.38,42.96,-93.16,-92.73
+Grip of Winter	Firm Bracers	0.00254	13163	0,-4.76,-70.63,-12.3,0.79
+Grip of Winter	Runemastered Firm Bracers	0.04708	64	0,-17.58,-41.38,-31.82
+Guiding Palm of the Eye	Shrine Sceptre	2.22	475	0,-2.27,5.37,-10.23,103.1,135.4,685.1
+Guiding Palm of the Heart	Shrine Sceptre	1.64	582	0,-23.38,-9.75,-13.18,83.14,112.2,420.9
+Guiding Palm of the Mind	Shrine Sceptre	1.28	624	0,-0.96,5.26,-18.57,102.9,109,352.7
+Hand of Weeping Black	Rattling Sceptre	0.00597	1020	0,33.12,-13.95,-8.56,-55.78,-12.36,-5.39
+Hand of Wisdom and Action	Runemastered Spiral Wraps	0.9928	20	0,0,0,-0.72
+Hand of Wisdom and Action	Spiral Wraps	0.1091	753	0,77.61,42.81,27.63
+Hateforge	Moulded Mitts	5	405	0,50,50,50,150
+Hateforge	Runemastered Moulded Mitts	19.2	3	0,1.19,21.42,288.6
+Headhunter	Heavy Belt	285.9	559	0,3.23,6.42,5.02,5.38,6.81,2.47
+Heart of the Well	Diamond	0.2238	100000	0,-25.97,24.27,14.65,-73.77,-71.98
+Heartbound Loop	Pearl Ring	0.00327	5711	0,-6.58,-12.83,-16.45,-10.86,-5.26,7.57
+Heatshiver	Runemastered Velvet Cap	1	39	0,16.96,14.79,16.96
+Heatshiver	Velvet Cap	0.00596	2365	0,-47.46,-0.72,-2.17,7.97
+Heroic Tragedy	Timeless Jewel	9	19834	0,6.22,14.75,1368,1387,2131
+Hiltless	Arced Blade	0.00597	9117	0,-11.39,-14.24,-8.54,-11.71,73.1,88.92
+Hiltless	Runeforged Arced Blade	0.434	291	0,-2.67,-15.54,11.48,0.24,30.71,-4.31
+Hinekora's Sight	Stellar Amulet	0.00901	9266	0,-24.72,-1.43,-25.04,-27.32,-23.71,-52.2
+Hinekora's Will	Stellar Amulet	0.1642	552	0,30.17,29.16,11.67,90.61,20.58,32.73
+Hoghunt	Felled Greatclub	0.00071	9283	0,-11.76,-21.18,-4.71,-11.76,-10.59,-16.47
+Hoghunt	Runeforged Felled Greatclub	0.05141	48	0,27.19,-32.55,-19.06,-8.8,8.48,-18.53
+Hoghunt	Runemastered Felled Greatclub	0.1085	33	0,-15.36,-12.06,7.71,51.72,56.28,14.42
+Horns of Brynden	Runemastered Rusted Greathelm	0.2123	26	0,42.47,12.74,30.67
+Horns of Brynden	Rusted Greathelm	0.00298	2653	0,109.8,-2.17,7.97
+Horror's Flight	Engraved Bracers	0.05513	4037	0,115.5,184.2,41.18,28.33
+Hrimnor's Hymn	Oak Greathammer	0.00896	2717	0,18.39,14.8,-8.46,-11.63,-12.37,-5.29
+Hrimnor's Hymn	Runeforged Oak Greathammer	0.5425	71	0,14.85,54.84,72.17,94.02,61.75,31.58
+Hrimnor's Hymn	Runemastered Oak Greathammer	0.5425	180	0,7.15,23.11,47.73,53.67,48.39,20.71
+Hyrri's Ire	Adorned Coat	0.0264	5202	0,7.75,42.11,-26.93,-38.55
+Hyrri's Ire	Runemastered Adorned Coat	1.65	51	0,-49.69,-36.09,-53.45,-57.68
+Hysseg's Claw	Familial Talisman	0.0037	10672	0,-6.98,-23.59,-73.09,-15.28,-28.24,22.92
+Hysseg's Claw	Runeforged Familial Talisman	0.2712	62	0,-41.6,-38.06,23.87,36.79,43.78,31.58
+Hysseg's Claw	Runemastered Familial Talisman	0.4882	72	0,5.44,-33.03,-11.52,-17.75,43.84,-29.51
+Icefang Orbit	Iron Ring	0.003	4951	0,-6.58,-12.83,-16.45,-10.86,-7.24,-1.32
+Icetomb	Mail Vestments	0.00293	1459	0,3.62,-2.17,13.77,-46.92
+Icetomb	Runemastered Mail Vestments	0.6126	12	0,-44.54,-30.34,74.74
+Idle Hands	Runemastered Sectioned Bracers	0.1213	66	0,8.28,42.81,41.87
+Idle Hands	Sectioned Bracers	0.00376	8050	0,9.48,6.03,62.07
+Idol of Uldurn	Crimson Amulet	0.003	3709	0,-9.55,-15.61,-9.87,-12.74,-10.19,-4.46
+Igniferis	Crimson Amulet	0.00327	12448	0,-9.55,-21.34,-19.11,-21.97,-10.19,4.14
+Immaculate Adherence	Solar Amulet	0.03602	1136	0,-45.51,-47.75,-45.04,-32.59,4.8,-11.35
+Indigon	Magus Tiara	0.0088	1507	0,3.62,46.74,468.7,59.42
+Indigon	Runemastered Magus Tiara	0.6065	30	0,3.95,-5.75,41.87
+Ingenuity	Utility Belt	0.006	18635	0,80.89,69.11,-9.87,74.52,83.12,91.08
+Innsmouth	Runemastered Shabby Hood	0.0447	20	0,-5.86,-11.16,47.14
+Innsmouth	Shabby Hood	0.00067	8586	0,13.89,2.78,-6.94
+Ironbound	Runeforged Warden Bow	0.4882	87	0,2629,115,236.9,171.4,149.6,64.47
+Ironbound	Warden Bow	0.00896	2889	0,165.8,741.8,357,252.8,337.3,183.5
+Irongrasp	Knight Armour	0.2877	2744	0,2.51,-8.81,-19.56,-25.22
+Irongrasp	Runemastered Knight Armour	0.6793	25	0,-8.2,33.05,-50.65
+Ironride	Runemastered Visored Helm	0.1637	11	0,-13.17,-4.8,27.63
+Ironride	Visored Helm	0.00391	1160	0,5.07,-0.72,-2.17,41.67
+Jarngreipr	Ringmail Gauntlets	0.00293	5587	0,3.62,-51.09,-43.12,-46.92
+Jarngreipr	Runemastered Ringmail Gauntlets	0.1745	33	0,8.28,-4.8,36.07
+Kalandra's Touch	Ring	72	278	0,-3.86,-2,7.47,12.04,34.69,44
+Kaltenhalt	Ridged Buckler	0.00075	7490	0,-5.48,1.37,-8.22,2.74
+Kaltenhalt	Runemastered Ridged Buckler	0.03139	21	0,60.43,106.4,60.07
+Kaom's Heart	Conqueror Plate	0.4784	1105	0,-30.73,30.94,0.84,-20.46
+Kaom's Heart	Runeforged Conqueror Plate	2	30	0,16.96,104.2,50.38,133.9
+Kaom's Roots	Monument Greaves	0.01173	1820	0,3.5,59.59,13.63,41.5
+Kaom's Roots	Runemastered Monument Greaves	0.6975	34	0,-50,-54.21,-65.13
+Keelhaul	Linen Belt	0.00318	17372	0,-9.55,-15.61,-9.87,-12.74,-29.62,1.27
+Keeper of the Arc	Runemastered Spiritbone Crown	0.05456	240	0,-45.17,-45.77,-83.84
+Keeper of the Arc	Spiritbone Crown	0.00596	2641	0,57.43,46.74,7.97
+Killjoy	Buckled Wraps	0.00254	2424	0,-71.43,-2.38,-12.3,0.79
+Killjoy	Runemastered Buckled Wraps	0.1103	13	0,-36.01,-22.11,28.97,17.24
+Kitoko's Current	Jewelled Gloves	0.00075	7190	0,-52.41,-48.97,-53.79,-48.28
+Kitoko's Current	Runemastered Jewelled Gloves	0.04897	43	0,-45.69,-19.26,-42.55
+Lavianga's Spirits	Gargantuan Mana Flask	1.16	1862	0,16.28,28.66,53.39,43.82,25.1
+Leer Cast	Hooded Mask	0.00293	6972	0,3.62,-2.17,13.77,6.16
+Leer Cast	Runemastered Hooded Mask	0.05974	22	0,-1.47,-13.65,-52.69
+Legionstride	Rough Greaves	0.00384	6362	0,3.62,-10.87,13.77,39.13
+Legionstride	Runemastered Rough Greaves	0.3639	133	0,39.22,22.41,21.6
+Leopold's Applause	Embroidered Gloves	0.3588	2604	0,12.5,-18,47.41,118
+Leopold's Applause	Runemastered Embroidered Gloves	1.6	28	0,112.6,112.6,119.3,70.58
+Levinstone	Topaz Ring	0.006	2190	0,-4.86,28.98,84.59,-54.1,-3.69,0.5
+Lifesprig	Attuned Wand	0.00071	13881	0,-6.98,-23.59,-14.62,-15.28,-74.75,-76.41
+Lightning Coil	Ancestral Mail	0.00293	4126	0,2.14,-3.57,12.14,4.64
+Lightning Coil	Runemastered Ancestral Mail	0.1323	23	0,94.91,-10.75,-64.53,-61.31
+Ligurium Talisman	Lapis Amulet	0.00235	10131	0,-9.87,-77.3,-74.34,-74.34,-75.33,-22.7
+Liminal Coil	Twisted Wand	0.05425	1278	0,8.72,7.53,102.3,128,30.27,114.9
+Lioneye's Glare	Heavy Bow	0.00896	2258	0,-11.21,-13.95,-8.46,-14.48,16.81,-5.29
+Lochtonial Caress	Runemastered Tempered Mitts	0.05456	102	0,116.6,185.6,27.63
+Lochtonial Caress	Tempered Mitts	0.00298	9781	0,9.48,6.03,28.45
+Loreweave	Ornate Ringmail	0.1654	8074	0,19.77,24.79,56.93,-57.21
+Loreweave	Runemastered Ornate Ringmail	0.991	208	0,-20.27,-20.27,-20.99
+Luminous Pace	Runemastered Straw Sandals	0.04768	29	0,273.3,185.6,11.53
+Luminous Pace	Straw Sandals	0.00391	10344	0,25,6.03,68.53
+Lycosidae	Rampart Tower Shield	0.00075	4688	0,-4.17,2.78,-6.94,4.17
+Lycosidae	Runemastered Rampart Tower Shield	0.1213	24	0,62.42,114.2,41.87
+Mageblood	Utility Belt	620	4769	0,3.18,5.68,22.73,27.32,36.36,40.91
+Mahuxotl's Machination	Omen Crest Shield	0.00293	2061	0,3.62,-2.17,13.77,6.16
+Makoto	Cursed Blade	5	430	0,0,0,0,25,25,25
+Maligaro's Virtuosity	Fine Bracers	0.05513	2906	0,7.75,42.11,-29.41,-35.84
+Maligaro's Virtuosity	Runemastered Fine Bracers	1.76	27	0,-48.63,-5.91,-9.69
+Marohi Erqi	Totemic Greatclub	0.2712	1423	0,-51.33,-48.39,-38.07,39.58,79.72,229
+Mask of the Sanguimancer	Face Mask	0.00254	3060	0,2.14,-12.14,12.14,-9.29
+Mask of the Sanguimancer	Runemastered Face Mask	0.1103	14	0,98.52,42.81,136.4,114.9
+Mask of the Stitched Demon	Feathered Tiara	0.00293	1487	0,2.14,-3.57,12.14,4.64
+Mask of the Stitched Demon	Runemastered Feathered Tiara	0.1694	6	0,8.28,7.33,32.12
+Mastered Domain	Irradiated Tablet	0.00301	17160	0,-74.29,-47.67,-75.3,-73.83,-72.46
+Matsya	Crescent Quarterstaff	0.00394	1881	0,-11.39,-14.24,-8.54,-11.71,-12.66,24.68
+Matsya	Runeforged Crescent Quarterstaff	0.5534	22	0,-57.8,-60.02,-50.24,-51.59,-32.47,-61.21
+Megalomaniac	Diamond	0.5596	28473	0,0,0,0,-30.16,-44.04
+Meginord's Girdle	Rawhide Belt	0.00327	17366	0,-9.55,-15.61,-9.87,-12.74,-8.28,4.14
+Melting Maelstrom	Ultimate Mana Flask	0.1109	1422	0,-1.38,23.28,-26.51,82.97,36.42
+Midnight Braid	Linen Belt	0.003	10931	0,-9.87,-12.83,-16.45,-19.41,-7.24,-1.32
+Mind of the Council	Death Mask	0.05513	1779	0,7.75,42.11,41.18,28.33
+Mind of the Council	Runemastered Death Mask	1	27	0,-53.71,0,0,0
+Ming's Heart	Amethyst Ring	0.003	8923	0,-6.58,-12.83,-16.45,-19.41,-7.24,-1.32
+Mist Whisper	Makeshift Crossbow	0.00071	10672	0,-11.76,-21.18,-4.71,-11.76,-10.59,-16.47
+Mist Whisper	Runeforged Makeshift Crossbow	0.05972	38	0,-6.95,9.38,4.14,20.8,-13.01,25.36
+Mjölner	Runemastered Torment Club	1	184	0,2.1,-65.52,-65.52,-65.52,-65.52,-65.52
+Mjölner	Torment Club	0.1085	3471	0,-22.13,-47.34,-50.45,-44.17,-53.09,-47.37
+Molten Tenet	Plate Belt	0.02702	13751	0,12.89,-17.66,-32.54,-56.4,-31.34,115
+Morior Invictus	Grand Regalia	5	4924	0,8.28,21.96,46.35,21.96
+Morior Invictus	Runemastered Grand Regalia	13	49	0,36,-29.79,30
+Murkshaft	Toxic Quiver	0.00298	4528	0,5.07,98.55,95.65,7.97
+Myris Uxor	Covert Hood	0.0088	2547	0,27.68,141,-15.89,-21.43
+Myris Uxor	Runemastered Covert Hood	0.5292	19	0,-46.76,-4.8,-5.42,3.17
+Nascent Hope	Thawing Charm	0.1109	4618	0,-12.84,23.28,-2.02,21.65,-9.06
+Nazir's Judgement	Runeforged Steelpoint Quarterstaff	0.217	62	0,1.86,-39.99,-28.51,-18.85,-17.75,-38.8
+Nazir's Judgement	Steelpoint Quarterstaff	0.00071	6423	0,-11.76,-21.18,-4.71,-11.76,-10.59,-16.47
+Nebuloch	Execratus Hammer	0.00299	2263	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Necromantle	Bone Raiment	0.00075	16031	0,-6.76,0,-9.46,1.35
+Necromantle	Runemastered Bone Raiment	0.01466	26	0,3.53,61.18,64.8,32.67
+Ngamahu's Chosen	Ruby Charm	0.00301	4535	0,-8.4,-3.95,-6.86,-50.43,-48.37
+Nightfall	Glacial Fortress	0.05513	3247	0,7.75,42.11,41.18,28.33
+Nightfall	Runemastered Glacial Fortress	2	25	0,0,10.15,100.1
+Nighthowl	Lunar Amulet	0.003	4136	0,80.89,69.11,-9.87,-12.74,-10.19,-4.46
+Nightscale	Pauascale Gloves	0.00254	16026	0,-13.04,-10.87,13.77,-7.97
+Nightscale	Runemastered Pauascale Gloves	0.06065	300	0,8.28,-28.6,-64.53
+Nightwalker	Frayed Shoes	0.00254	13711	0,-4.76,-2.38,-12.3,0.79
+Nightwalker	Runemastered Frayed Shoes	0.4488	35	0,-9.89,-4.93,-12.64
+Nocturne	Runemastered Wooden Buckler	0.01311	18	0,79,115.9,-53.64
+Nocturne	Wooden Buckler	0.00067	4579	0,12.33,1.37,1.37,-8.22
+Northpaw	Runemastered Suede Bracers	0.05456	55	0,8.28,20.78,-36.19
+Northpaw	Suede Bracers	0.00894	3268	0,57.43,-2.17,61.96
+Oaksworn	Runemastered Sigil Crest Shield	0.05456	40	0,-10.56,-18.99,-42.74
+Oaksworn	Sigil Crest Shield	0.00067	8564	0,12.33,1.37,-8.22
+Obern's Bastion	Runemastered Stacked Sabatons	0.3164	49	0,-22.66,2.01,5.75
+Obern's Bastion	Stacked Sabatons	0.00062	10245	0,13.89,2.78,-13.89
+Olroth's Resolve	Ultimate Life Flask	0.05544	993	0,97.24,146.6,46.97,82.97,36.42
+Olrovasara	Runemastered Torment Club	0.05425	416	0,-2.67,3.23,23.87,39.58,79.72,31.58
+Olrovasara	Torment Club	0.00299	3905	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Opportunity	Ultimate Life Flask	0.0388	8631	0,1.79,6.82,34.73,65.5,47.92
+Original Sin	Amethyst Ring	0.4928	1053	0,-24.9,-32.93,-43.52,-12.03,39.66,-8.11
+Oro's Sacrifice	Twilight Longsword	0.05425	7547	0,-2.67,-34.17,23.87,-45.91,34.03,31.58
+Painter's Servant	Runemastered Torn Gloves	0.1637	115	0,18.41,42.81,-4.28
+Painter's Servant	Torn Gloves	0.00298	8082	0,25,6.47,16.38,28.45
+Pale Sovereign's Demand	Diamond	45	19435	0,3.45,6.9,22.1,34.48,55.17
+Pariah's Embrace	Cloaked Mail	0.00075	11270	0,-6.76,0,198.6,1.35
+Pariah's Embrace	Runemastered Cloaked Mail	0.1103	66	0,1.57,64.95,9.79,99.6
+Penance	Conscripted Instrument	0.02986	2213	0,-11.25,-39.78,-9.41,-11.63,-12.42,-5.36
+Perandus Seal	Gold Ring	0.006	1984	0,-9.55,-15.61,-9.87,-12.74,-10.19,91.08
+Perfidy	Knight Armour	0.01466	9267	0,-17.16,-2.28,-20.46,-46.92
+Perfidy	Runemastered Knight Armour	1.39	20	0,95.51,20.26,50.41
+Periphery	Heartwood Shortbow	0.02389	3924	0,-31.51,-41.01,-32.98,-77.01,-48.65,-91.72
+Pillar of the Caged God	Long Quarterstaff	0.00597	3446	0,121.9,244.1,128.8,32.49,75.12,-5.39
+Pillar of the Caged God	Runeforged Long Quarterstaff	0.3255	107	0,-16.57,17.97,-11.52,39.58,28.37,12.78
+Pillar of the Caged God	Runemastered Long Quarterstaff	0.8138	79	0,-7.3,-1.69,65.15,26.29,15.5,-6.02
+Plaguefinger	Gauze Wraps	0.01466	4437	0,-67.39,42.11,-70.76,-65.88
+Plaguefinger	Runemastered Gauze Wraps	0.4852	66	0,33.35,53.61,76.93
+Pledge of Absolution	Burnished Gauntlets	0.02933	2906	0,7.75,42.11,-26.93,-31.73
+Pledge of Absolution	Runemastered Burnished Gauntlets	0.3969	19	0,-21.31,-48.72,-69.68,-60.31
+Polcirkeln	Sapphire Ring	0.003	10648	0,-9.55,-15.61,-9.87,-12.74,-8.28,-4.46
+Powertread	Hunting Shoes	0.00293	2856	0,96.74,-2.17,127.5,6.16
+Powertread	Runemastered Hunting Shoes	0.5458	41	0,-28.25,15.28,-23.08
+Pragmatism	Maji Platemail	1.08	5696	0,-22.66,-65.32,-79.94,-64.03
+Pragmatism	Runemastered Explorer Armour	25.4	2	0,-1,-43.33,-15.33
+Pragmatism	Runemastered Maji Platemail	3.58	123	0,-25,-58.48,-55.31
+Prayers for Rain	Keth Raiment	0.00075	6685	0,-5.48,1.37,-8.22,2.74
+Prayers for Rain	Runemastered Keth Raiment	0.05794	39	0,8.28,-11.6,35.53
+Prism Guardian	Intricate Crest Shield	0.2205	5423	0,8.28,42.81,13.5,3.17
+Prism Guardian	Runemastered Intricate Crest Shield	1.82	65	0,-0.71,4.74,-9.02
+Prism of Belief	Diamond	0.0028	65177	0,1.08,2.88,-2.88,-21.58,0.72
+Prized Pain	Iron Ring	0.01171	2441	0,80.89,69.11,170.1,74.52,259.2,272.9
+Quatl's Molt	Runemastered Serpentscale Coat	0.3601	14	0,22.72,69.46,-43.84
+Quatl's Molt	Serpentscale Coat	0.00298	2980	0,5.07,-2.17,7.97
+Quecholli	Crumbling Maul	0.00299	1246	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Quecholli	Runeforged Crumbling Maul	0.358	27	0,-1.63,-25.33,-18.3,2.93,-2.49,-7.61
+Queen of the Forest	Runemastered Smuggler Coat	0.8184	44	0,-23.14,-23.14,-37.1
+Queen of the Forest	Smuggler Coat	0.00894	1834	0,4.83,-2.29,7.84
+Quill Rain	Runeforged Shortbow	0.3201	63	0,9.48,70.26,32.11,-2.99,-0.22,-45.5
+Quill Rain	Shortbow	0.00896	1917	0,-11.25,-28.31,169.8,-42.58,-28.47,-52.67
+Radiant Grief	Lace Hood	0.00587	13908	0,-48.19,-51.09,127.5,6.34
+Radiant Grief	Runemastered Lace Hood	0.1213	674	0,8.28,42.81,-5.42
+Rampart Raptor	Runeforged Tense Crossbow	0.3798	297	0,-2.67,-7.1,-0.91,11.67,25.81,-7.89
+Rampart Raptor	Runemastered Tense Crossbow	0.7052	314	0,-3.69,-36.16,2.14,-7.92,0,-29.48
+Rampart Raptor	Tense Crossbow	0.00299	8781	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Rathpith Globe	Runemastered Plumed Focus	20	1	0,1900
+Rathpith Globe	Sacred Focus	1.3	1547	0,30.87,-39.87,-19.73
+Rearguard	Blunt Quiver	0.00075	8331	0,-11.54,-5.13,-14.1,-3.85
+Redbeak	Runeforged Shortsword	0.07734	77	0,-4.58,-39.28,-51.42,-17.89,14.98,-63.22
+Redbeak	Shortsword	0.00299	5146	0,-55.63,-57.05,-8.56,-11.57,-56.26,-52.61
+Redblade Banner	Heraldric Tower Shield	0.01466	4873	0,3.57,-16.24,-18.78,-24.16
+Redblade Banner	Runemastered Heraldric Tower Shield	1.1	42	0,0,0,9.78
+Redemption	Trarthan Cannon	0.05425	5264	0,87.41,106.4,23.87,39.58,34.03,31.58
+Redflare Conduit	Anchorite Garb	0.00075	6011	0,-4.76,-2.38,63.49,-70.24
+Redflare Conduit	Runemastered Anchorite Garb	0.1103	100	0,-18.79,7.11,-29.06,-35.52
+Reins of the Lord	Scarlet Pendant	0.006	6997	0,-9.76,-43.69,-40.08,-70.94,-69.46,-36.37
+Revered Resin	Amber Amulet	0.00149	14197	0,-9.87,-18.75,-16.45,-19.41,-75.33,-50.99
+Reverie	Runemastered Shaman Mantle	0.2728	121	0,-16.66,9.92,-50.88
+Reverie	Shaman Mantle	0.0596	5419	0,19.05,-68.25,40.17
+Riptide	Seaglass Spear	0.00896	6921	0,165.8,71.84,82.59,76.58,75,183.5
+Rise of the Phoenix	Omen Crest Shield	0.00254	4548	0,23.28,16.38,-4.74,9.48
+Rise of the Phoenix	Runemastered Omen Crest Shield	0.06065	42	0,8.28,42.81,-29.06
+Rite of Passage	Golden Charm	210	602	0,0.61,9.2,10.43,22.64,28.83
+Rondel de Ezo	Plated Buckler	0.00075	4248	0,-5.48,1.37,-8.22,2.74
+Rondel de Ezo	Runemastered Plated Buckler	0.02354	6	0,267.7,84.22,100.8
+Rondel of Fragility	Lunar Amulet	0.00235	10093	0,-9.87,-18.75,-16.45,-19.41,-7.24,-22.7
+Runeseeker's Call	Runemastered Runic Fork	389.6	47	0,-0.47,10,15,19.37,13.23,29.87
+Runeseeker's Call	Runic Fork	385	48	0,-2.22,10.82,14.08,13.75,12.45,25.49
+Ryslatha's Coil	Ornate Belt	0.09006	9400	0,-44.74,72.34,83.51,-30.65,453,484.8
+Sable Edge	Covetous Blade	1	3677	0,-2.67,-38.06,-38.07,-44.17,-10.14,142.5
+Sacred Flame	Shrine Sceptre	0.2712	1614	0,-28.22,29.03,37.8,39.58,57.26,-17.76
+Sacrosanctum	Corvus Mantle	0.00293	6188	0,2.14,-3.57,12.14,-47.68
+Sacrosanctum	Runemastered Corvus Mantle	1	132	0,0,0,0,0
+Sadist's Mercy	Flanged Mace	0.01493	8069	0,-46.77,-82.83,-8.49,76.68,-29.97,-5.39
+Saffell's Frame	Emblem Crest Shield	0.0088	1993	0,104.3,2080,460.7,214.3
+Saffell's Frame	Runemastered Emblem Crest Shield	0.07485	37	0,1.78,14.65,2.94,-11.91
+Safrin's Resolve	Ring	17	106	0,-24.24,-24.24,127.3,216.7,203,157.6
+Saitha's Spear	Barbed Spear	0.04151	3552	0,-13.05,-14.01,137.8,264.7,369.6,163
+Saitha's Spear	Runeforged Barbed Spear	1.02	38	0,-13.37,3.23,-23.2,15.85,21.27,23.88
+Sands of Silk	Runemastered Shrouded Vest	0.5456	71	0,-2.62,40.25,-23.48
+Sands of Silk	Shrouded Vest	0.00596	3436	0,109.8,389.1,115.9
+Sandstorm Visage	Chain Tiara	2.48	145	0,33.88,33.88,0.41,-16.97
+Sandstorm Visage	Runemastered Chain Tiara	7	3	0,-26.67,-16.67,-26.67,16.67
+Sanguine Diviner	Bone Wand	0.00071	6673	0,-11.76,-17.65,-4.71,-11.76,-10.59,-16.47
+Sanguis Heroum	Staunching Charm	0.01203	4987	0,-29.49,-25.97,-4.4,-23.59,5.9
+Scold's Bridle	Jade Tiara	0.00293	4565	0,3.62,95.65,13.77,6.16
+Scold's Bridle	Runemastered Jade Tiara	0.3032	99	0,-14.46,-0.56,-29.06
+Screamcatcher	Roaring Staff	0.00299	12206	0,-11.39,-14.24,-18.67,-19.3,-12.66,-5.38
+Sculpted Suffering	Runeforged Warpick	0.3255	90	0,-25.13,-20.6,-23.77,-3.37,23.84,-39.27
+Sculpted Suffering	Warpick	0.0037	6136	0,-6.98,-23.59,-14.62,-15.28,-28.24,22.92
+Season of the Hunt	Overseer Tablet	0.1679	2608	0,-46.61,-32.3,-23.93,-28.73,109.2
+Seed of Cataclysm	Lazuli Ring	0.003	2356	0,80.89,-15.61,-9.87,-12.74,-10.19,-4.46
+Seeing Stars	Marching Mace	0.0037	2375	0,-6.98,-23.59,-14.62,-15.28,-28.24,22.92
+Seeing Stars	Runeforged Marching Mace	0.02986	17	0,-29.02,-24.73,-9.67,1.79,11.07,-47.19
+Serle's Grit	Kalguuran Forgehammer	0.00299	4891	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Serle's Grit	Runeforged Kalguuran Forgehammer	0.05425	236	0,-14.1,-8.89,9.32,-38.4,-20.69,-41.94
+Serpent's Egg	Gold Amulet	0.02972	4727	0,-41.27,-45.09,-25.04,-27.32,-40.16,57.67
+Serpent's Lesson	Runemastered Tonal Focus	0.1637	11	0,-1.57,29.82,16.02
+Serpent's Lesson	Tonal Focus	0.00376	745	0,9.48,6.47,-8.62,62.07
+Seske's Spoon	Crone Knife	0.00299	3264	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+Seske's Spoon	Runeforged Crone Knife	0.1628	64	0,-19.35,-26.27,-11.52,-20.24,0.13,-43.61
+Seven-League Step	Featherweight Boots	1.32	1156	0,19.72,17.63,9.8,70.13
+Seven-League Step	Runemastered Featherweight Boots	1.9	24	0,8.78,13.26,-5.08
+Shackles of the Wretched	Aged Cuffs	0.00075	4575	0,-11.54,-5.13,-14.1,-3.85
+Shackles of the Wretched	Runemastered Aged Cuffs	0.0264	26	0,47.96,68.96,62.39,36.58
+Shankgonne	Covered Sabatons	0.00075	7012	0,-6.76,0,-9.46,1.35
+Shankgonne	Runemastered Covered Sabatons	0.1194	6	0,-40.98,-65.48,-61.99,1.79
+Shattered Moon	Frigid Wand	0.01194	2772	0,-11.39,-14.24,-8.54,1185,337.3,277.8
+Shavronne's Satchel	Fine Belt	0.00901	8100	0,-29.54,-15.53,-46.02,18.59,-10.25,-42.65
+Shiversting	Bastard Sword	0.00299	11435	0,-6.98,-76.74,-14.62,-75.08,-8.31,-0.66
+Shiversting	Runeforged Bastard Sword	0.1628	315	0,-1.02,-12.52,4.97,18.29,-8.62,-33.1
+Shyaba	Runeforged Temple Maul	0.217	66	0,-13.76,0.61,17.59,23.68,43.44,-33.38
+Shyaba	Temple Maul	0.0037	8102	0,-11.39,-27.22,-8.54,-19.3,-31.65,17.09
+Siegebreaker	Ornate Belt	0.00074	19213	0,-9.87,-18.75,-16.45,-19.41,-75,-75.66
+Sierran Inheritance	Marabout Garb	0.00293	1501	0,3.62,-2.17,13.77,6.16
+Sierran Inheritance	Runemastered Marabout Garb	0.3639	21	0,51.59,280.8,183.7
+Silks of Veneration	Arcane Raiment	0.02024	2698	0,-38.71,-42.14,34.5,44.57
+Silks of Veneration	Runemastered Arcane Raiment	1.86	17	0,67.6,70.35,95.43,68.5
+Silverthorne	Runemastered Spiked Buckler	0.05456	20	0,14.18,171.4,27.63
+Silverthorne	Spiked Buckler	0.00067	6786	0,12.33,1.37,-8.22
+Sine Aequo	Grand Manchettes	0.4962	2569	0,8.28,7.11,-21.97,-41.97
+Sine Aequo	Runemastered Grand Manchettes	4	59	0,-2.5,0,0
+Sire of Shards	Chiming Staff	0.00071	7299	0,-55.88,-60.59,-52.94,-55.88,27.06,-58.24
+Skin of the Loyal	Garment	0.05513	520	0,7.75,184.2,41.18,28.33
+Skin of the Loyal	Runeforged Garment	5	9	0,-6.9,6.9,-13.79,-13.79
+Skysliver	Runeforged Winged Spear	0.5425	40	0,-20.84,-40.48,-38.42,39.58,44.94,-12.28
+Skysliver	Winged Spear	0.00597	3017	0,-14.16,-42.6,-39.01,-70.51,-70.82,-36.89
+Slivertongue	Runeforged Zealot Bow	0.1184	96	0,-20.55,3.22,1.11,39.58,46.71,-41.42
+Slivertongue	Zealot Bow	0.0037	12614	0,-6.98,-23.59,-14.62,-53.82,-28.24,22.92
+Snakebite	Runemastered Spined Bracers	0.7202	25	0,36.09,0,-27.98
+Snakebite	Spined Bracers	0.00596	4345	0,-37.07,-2.24,-56.84
+Snakepit	Pearl Ring	0.02101	3917	0,-7.86,20.65,83.51,42.27,361.4,36.43
+Solerai's Radiance	Plate Belt	0.1061	14339	0,-2.38,-3.13,22.38,42.96,81.6,157.1
+Solus Ipse	Grand Visage	0.01173	651	0,-15.45,-40.13,-32.74,-13.3
+Solus Ipse	Runemastered Grand Visage	0.6793	13	0,-11.21,-6.32,-36.44
+Sorrowshroud	Ascetic Garb	0.00293	5896	0,2.14,-3.57,12.14,-47.68
+Sorrowshroud	Runemastered Ascetic Garb	0.2716	68	0,35.35,23.17,-11.33,-20.6
+Soul Mantle	Runemastered Sacrificial Mantle	0.1213	67	0,-4.46,26.01,-16.55
+Soul Mantle	Sacrificial Mantle	0.00391	5770	0,9.48,16.38,68.53
+Soul Tether	Long Belt	0.00235	8494	0,226.2,194,181,191.7,163.1,179.8
+Spinehail	Penetrating Quiver	0.00384	2479	0,3.62,-2.17,49.28,39.13
+Spire of Ire	Helix Spear	0.01194	1499	0,-11.21,-13.95,-8.46,17.86,16.81,26.22
+Spiteful Floret	Nettle Talisman	0.0037	6545	0,-6.98,-76.74,-14.62,-75.75,-28.24,22.92
+Spiteful Floret	Runeforged Nettle Talisman	0.3255	39	0,-11.25,-19.06,-18.56,-27.04,87.89,106.3
+Spiteful Floret	Runemastered Nettle Talisman	0.434	26	0,-2.67,17.68,20.15,6.08,54.56,5.26
+Splinter of Lorrata	Hardwood Spear	0.0209	498	0,-11.25,-31.19,61.87,82.41,75.15,-33.76
+Splinter of Lorrata	Runeforged Hardwood Spear	0.8083	10	0,2.94,99.28,58.67,38.53,65.63,-9.66
+Splinterheart	Recurve Bow	0.0037	10345	0,-6.98,-23.59,-14.62,-15.28,-28.24,22.92
+Splinterheart	Runeforged Recurve Bow	0.2712	190	0,-14.02,-30.02,-16.02,-29.03,21.84,11.51
+Stalwart Ode	Laminate Buckler	0.00075	4865	0,-5.48,1.37,-8.22,2.74
+Stalwart Ode	Runemastered Laminate Buckler	0.1516	26	0,-13.38,-29.83,-29.07
+Starkonja's Head	Leatherbound Hood	0.00293	3718	0,107.2,-2.17,13.77,6.16
+Starkonja's Head	Runemastered Leatherbound Hood	0.9098	42	0,-7.42,-8.42,-9.02
+Stone of Lazhwar	Lapis Amulet	0.00235	9456	0,-9.87,-18.75,-16.45,-19.41,-27.3,-22.7
+Strugglescream	Stellar Amulet	0.2738	354	0,-39.47,-48.53,-31.49,42.96,81.6,563.6
+Sunsplinter	Array Buckler	0.2756	2963	0,-7.64,-18.79,-19.33,-8.34
+Sunsplinter	Runemastered Array Buckler	1	37	0,3.28,6.54,6.54,-46.73
+Surefooted Sigil	Jade Amulet	0.03002	6842	0,-2.38,-3.13,22.38,171.6,29.89,-27.22
+Surge of the Tide	Lumbering Talisman	0.0037	7672	0,-6.98,-23.59,-14.62,-15.28,-28.24,22.92
+Svalinn	Crucible Tower Shield	2.39	4594	0,0,119.8,100,139.2
+Svalinn	Runemastered Crucible Tower Shield	4	684	0,33.33,66.67,66.67,33.33
+Sylvan's Effigy	Stoic Sceptre	0.05425	9012	0,-32.09,3.23,-31.38,-46.57,79.72,31.58
+Tabula Rasa	Garment	0.4962	383	0,-5.5,6.82,76.87,44.7
+Tabula Rasa	Runeforged Garment	7.2	22	0,-25,13.75,6.25,-10
+Tangletongue	Forked Spear	0.0037	9368	0,-6.98,-35.22,-73.09,-15.28,-51.16,22.92
+Tangletongue	Runeforged Forked Spear	0.2712	73	0,-42.75,-45.47,-49.73,-42.52,-37.63,-61.3
+Taryn's Shiver	Gelid Staff	0.00896	947	0,-55.63,-13.95,32.65,32.49,26.94,42
+Temporalis	Runemastered Silk Robe	4808	4	0,-23.46,-6.73,-6.56
+Temporalis	Silk Robe	4210	42	0,3.44,93.05,26.04
+Tetzlapokal's Desire	Runemastered Votive Raiment	0.1637	25	0,6.15,47.73,32.02
+Tetzlapokal's Desire	Votive Raiment	0.00298	1701	0,5.07,-0.72,-2.17,7.97
+The Adorned	Diamond	1	1385	0,6.22,14.75,23.95,23.95,23.95
+The Anvil	Bloodstone Amulet	0.00235	2077	0,-9.87,-18.75,-16.45,-19.41,-27.3,-22.7
+The Auspex	Exquisite Vest	0.00293	2178	0,104.3,92.86,124.3,4.64
+The Auspex	Runemastered Exquisite Vest	0.4962	19	0,-12.21,286,532.2,213.7
+The Barrow Dweller	Rogue Armour	0.00075	8970	0,-5.48,1.37,-8.22,2.74
+The Barrow Dweller	Runemastered Rogue Armour	0.06065	44	0,-13.38,-28.6,-29.06
+The Biting Gale	Full Plate	0.00075	7824	0,-11.54,-5.13,-14.1,-3.85
+The Biting Gale	Runemastered Full Plate	0.04552	40	0,8.28,-28.6,-46.76
+The Black Cat	Grounding Charm	0.00902	1813	0,-8.37,-24.98,11.74,39.05,-38.09
+The Black Doubt	Hexer's Robe	0.00075	6848	0,-4.17,2.78,-6.94,4.17
+The Black Doubt	Runemastered Hexer's Robe	0.06065	34	0,-45.86,-28.6,-29.06
+The Black Insignia	Corsair Cap	0.00384	1955	0,2.14,-3.57,12.14,37.14
+The Black Insignia	Runemastered Corsair Cap	0.5513	11	0,-12.02,-46.45,-46.8,61.2
+The Blood Thorn	Runeforged Wrapped Quarterstaff	0.1072	40	0,-16.33,28.46,69.57,349.9,368.6,223.6
+The Blood Thorn	Wrapped Quarterstaff	0.00071	8554	0,-11.76,-21.18,-4.71,-11.76,-10.59,-16.47
+The Brass Dome	Champion Cuirass	0.0088	6354	0,-18.29,-22.86,-10.29,-37.14
+The Brass Dome	Runeforged Champion Cuirass	0.3825	94	0,-18.38,5.49,-23.72,-55.04
+The Bringer of Rain	Decorated Helm	0.4784	3229	0,-19.72,55.8,4.14,144.2
+The Bringer of Rain	Runemastered Decorated Helm	2	52	0,-18.79,6.39,-41.52,16.96
+The Burden of Leadership	Tapestry Relic	0.00603	547	0,2.93,4.76,-1.1,4.76,120.9
+The Burden of Shadows	Chiming Staff	0.0037	1433	0,-6.98,-23.59,-14.62,-15.28,-28.24,22.92
+The Burrower	Topaz Ring	0.00318	3876	0,-6.58,-12.83,-16.45,-19.41,-5.26,4.61
+The Celestial Brace	Destroyer Mitts	0.00293	1077	0,-48.93,-3.57,12.14,-47.68
+The Celestial Brace	Runemastered Destroyer Mitts	2	8	0,-20,-50,-50.75,0
+The Changing Seasons	Seal Relic	0.00904	172	0,-29,8.2,70.24,8.2,14
+The Coming Calamity	Heroic Armour	0.01144	8214	0,-31,-38.12,51.51,38
+The Coming Calamity	Runemastered Heroic Armour	0.991	132	0,-0.28,-0.84,-0.9
+The Covenant	Altar Robe	0.0088	1233	0,2.14,-35.71,49.52,4.76
+The Covenant	Runemastered Altar Robe	0.5237	16	0,34.4,38.18,41.77,-25.75
+The Dark Defiler	Rattling Sceptre	0.0037	8206	0,-75.08,-77.74,-17.94,-15.28,-28.24,22.92
+The Desperate Alliance	Vase Relic	2.53	1034	0,1.41,-1.25,1.75,0,-15.61
+The Devouring Diadem	Runemastered Wicker Tiara	0.03338	17	0,4.85,-2.28,20.85
+The Devouring Diadem	Wicker Tiara	0.00067	6926	0,-64.66,-68.1,-68.1,-71.12
+The Empty Roar	Cultist Greathammer	0.00071	5074	0,-11.76,-21.18,-4.71,-11.76,-10.59,-16.47
+The Empty Roar	Runeforged Cultist Greathammer	0.1085	51	0,21.67,-9.68,-7.1,4.69,21.31,-34.21
+The Eternal Spark	Crystal Focus	0.00075	4366	0,-11.54,-5.13,-14.1,-3.85
+The Eternal Spark	Runemastered Crystal Focus	0.05185	27	0,-18.78,-21.08,41.87,-39.36
+The Everlasting Gaze	Azure Amulet	0.00235	21514	0,-9.87,-15.61,-19.11,-21.97,-29.62,-25.16
+The Fall of the Axe	Silver Charm	1	2415	0,1.15,-36.91,-43.47,-36.91,-36.91
+The Fallen Formation	Lamellar Mail	34.9	1156	0,15.06,27.85,11.54,34.23
+The Fallen Formation	Runemastered Lamellar Mail	40	41	0,12.94,26.18,17.65
+The Flame of Hope	Tribal Bow	0.1085	10705	0,-1.11,4.88,-29.57,41.82,265.2,167.4
+The Flesh Poppet	Runeforged Vicious Talisman	0.9882	16	0,1.09,-22.58,-29.29,-41.84,1.06,-0.13
+The Flesh Poppet	Vicious Talisman	0.00299	2492	0,-11.39,-14.24,-8.54,-11.71,-12.66,-5.38
+The Gnashing Sash	Wide Belt	494.7	18	0,27.75,5.92,-15.86,-16.51,-17.07,130.7
+The Grand Project	Irradiated Tablet	6.25	3588	0,44.76,37.76,10.98,16.6,0.47
+The Hallowed Monarch	Lavish Crown	0.9827	3257	0,4.03,27,1.34,-17.9
+The Hallowed Monarch	Runemastered Lavish Crown	3.3	34	0,-16.95,33.33,10
+The Hammer of Faith	Giant Maul	0.217	3894	0,-15.11,-22.58,-38.07,-12.76,34.79,-34.21
+The Hollow Mask	Hewn Mask	0.00143	6620	0,-68.97,-68.1,-71.12,-38.36
+The Hollow Mask	Runemastered Hewn Mask	0.1538	53	0,530.5,217.4,-0.06
+The Honoured Dead	Closed Helm	0.0088	8067	0,-38.71,-80.71,-32.71,-37.14
+The Honoured Dead	Runemastered Closed Helm	1	13	0,0,0,0,0
+The Infinite Pursuit	Bronze Greaves	0.00244	8642	0,224.3,0,198.6,229.7
+The Infinite Pursuit	Runemastered Bronze Greaves	0.1103	32	0,8.46,13.08,-26.78,-31.93
+The Knight-errant	Mail Sabatons	0.00254	6222	0,-4.17,2.78,206.9,252.8
+The Knight-errant	Runemastered Mail Sabatons	0.06065	24	0,-5.87,-55.58,-50.09
+The Last Flame	Incense Relic	3740	29	0,43.27,22.8,93.42,63.73,53.09
+The Last Lament	Desolate Crossbow	0.01493	3159	0,-33.44,-13.95,-8.48,10.46,9.51,18.3
+The Lethal Draw	Sacral Quiver	0.0298	1718	0,-32.26,-68.42,-30.29
+The Leviathan	Chieftain Cuirass	0.00293	2403	0,2.14,-3.57,12.14,4.64
+The Leviathan	Runemastered Chieftain Cuirass	0.5623	15	0,-16.94,-10.99,16.61,-9.9
+The Master's Reach	Tethering Bands	48	286	0,0,2.56,23.08
+The Mutable Star	Cleric Vestments	0.00254	3287	0,2.14,-3.57,12.14,-9.29
+The Mutable Star	Runemastered Cleric Vestments	0.1584	14	0,8.28,5.16,-43.25,-25.88
+The Ordained	Grand Spear	0.05972	2776	0,-2.67,3.23,-51.69,39.58,34.03,44.85
+The Pandemonius	Lapis Amulet	0.01771	4156	0,0.48,-4.97,-21.32,-35.72,-33.81,-29.55
+The Peacemaker's Draught	Amphora Relic	0.00301	702	0,2.93,4.76,-1.1,4.76,10.26
+The Prisoner's Manacles	Kalguuran Cuffs	0.00075	7259	0,3.45,-68.1,-4.74,-67.67
+The Prisoner's Manacles	Runemastered Verisium Cuffs	0.1637	33	0,0.84,-32.17,70.29
+The Rat Cage	Runemastered Scout's Vest	0.05929	30	0,51.03,-27.8,93.44
+The Rat Cage	Scout's Vest	0.00067	5821	0,12.33,1.37,-8.22
+The Raven's Flock	Perching Staff	0.02986	2530	0,-2.67,3.23,23.87,39.58,32.02,-27.58
+The Sands of Time	Chronal Sceptre	0.05425	656	0,159.6,175.3,230.3,272.2,59.06,250.9
+The Searing Touch	Pyrophyte Staff	0.05425	7582	0,-67.56,-65.59,-58.71,-53.47,-40.09,-56.14
+The Sentry	Gothic Quarterstaff	0.00071	9060	0,-6.98,-76.74,-73.09,-75.08,-74.75,-76.41
+The Sentry	Runeforged Gothic Quarterstaff	0.08391	64	0,-2.67,3.23,-38.07,-30.21,-10.14,1.76
+The Sentry	Runemastered Gothic Quarterstaff	0.5262	38	0,75.2,23.87,36.25,35.4,79.72,27.63
+The Smiling Knight	Cowled Helm	0.00075	6365	0,-6.76,0,-9.46,1.35
+The Smiling Knight	Runemastered Cowled Helm	0.08799	49	0,-10.8,-4.8,-6.05,-31.39
+The Sunken Vessel	Knight Armour	0.00075	12913	0,-5.48,1.37,-8.22,2.74
+The Sunken Vessel	Runemastered Knight Armour	0.0157	105	0,3.55,-2.24,13.69
+The Surrender	Runemastered Vaal Tower Shield	0.6002	11	0,13.9,221.4,92.91
+The Surrender	Vaal Tower Shield	0.00596	3070	0,10.29,4.38,2.86,13.52
+The Taming	Prismatic Ring	2.19	2073	0,-4.96,21.43,7.38,1.34,-11.48,-26.06
+The Thaumic Draw	Volant Quiver	0.00596	6763	0,104.5,98.55,144.4,7.97
+The Three Dragons	Runemastered Solid Mask	0.1091	37	0,322.3,185.6,155.2
+The Three Dragons	Solid Mask	0.00067	6712	0,-44.83,-48.97,-53.79
+The Unborn Lich	Ravenous Staff	0.00299	52044	0,-8.2,48.31,57.81,52.35,-69.84,-67.32
+The Unleashed	Revered Vestments	0.00293	797	0,3.62,-2.17,13.77,6.16
+The Unleashed	Runemastered Revered Vestments	0.06065	111	0,-45.69,-28.38,-28.85
+The Vertex	Runemastered Tribal Mask	10.4	25	0,-15.13,0,4
+The Vertex	Tribal Mask	10	1515	0,1.15,-12.8,-19.7,17.55
+The Vile Knight	Runemastered Shielded Helm	0.0745	24	0,7,-28.34,-10.09
+The Vile Knight	Shielded Helm	0.00067	6148	0,11.11,2.78,-6.94
+The Wanderer	Leather Vest	11.96	949	0,-2.87,-1.3,81.95,99.33
+The Wanderer	Runemastered Leather Vest	16.2	7	0,11.11,-11.11,80
+The Watcher in the Dark	Rotwood Oar	0.01493	7041	0,-33.44,7.53,14.42,-11.65,9.51,18.3
+The Whispering Ice	Permafrost Staff	0.05425	2729	0,27.19,-13.98,9.79,-11.63,19.97,71.95
+The Wicked Quill	Withered Wand	0.00071	10478	0,-11.76,-21.18,-4.71,-11.76,-10.59,-16.47
+Thief's Torment	Emerald Ring	0.01501	1936	0,35.51,26.75,-10.03,-12.74,-10.19,139
+Threaded Light	Runemastered Woven Focus	0.08404	39	0,679.7,138,-34.47
+Threaded Light	Woven Focus	0.00298	5696	0,25,18.1,16.38,28.45
+Thrillsteel	Runemastered Spired Greathelm	0.4365	15	0,68.79,30.21,50.15
+Thrillsteel	Spired Greathelm	0.08016	2443	0,18.41,42.81,-6.25
+Thunderfist	Runemastered Utility Wraps	1.06	16	0,152.9,94.53,34.52
+Thunderfist	Utility Wraps	0.00894	4425	0,57.43,48.91,46.56,61.96
+Thunderstep	Runemastered Studded Boots	0.2673	210	0,-19.19,113.2,-6.66
+Thunderstep	Studded Boots	0.1091	9344	0,176.1,-40.13,706.5
+Tidebreaker	Pointed Maul	0.01194	4844	0,18.39,-13.95,-8.46,-11.63,-12.37,26.22
+Tidebreaker	Runeforged Pointed Maul	1.23	351	0,1.98,-4.99,-1.72,-0.03,-4.66,-20.77
+Titanrot Cataphract	Maraketh Cuirass	0.00254	13756	0,-1.37,1.37,202.7,248
+Titanrot Cataphract	Runemastered Maraketh Cuirass	0.1202	186	0,46.3,42.81,40.54
+Torchoak Step	Reefsteel Greaves	0.00075	16807	0,-4.17,148.6,-6.94,4.17
+Torchoak Step	Runemastered Reefsteel Greaves	0.03139	61	0,-15.91,-48.39,-75.52
+Trampletoe	Runemastered Trimmed Greaves	1.09	33	0,-25.95,-25.95,-59.6
+Trampletoe	Trimmed Greaves	0.07152	2768	0,18.41,23.95,13.29,-16.35
+Treefingers	Riveted Mitts	0.1103	5196	0,8.28,42.81,41.87,28.96
+Treefingers	Runemastered Riveted Mitts	1	54	0,-8.35,-27.35,0
+Trenchtimbre	Runeforged Spiked Club	0.4286	77	0,81.69,72.04,106.4,55.09,58.67,15.5
+Trenchtimbre	Spiked Club	0.01194	2832	0,-11.23,-26.27,-8.47,-36.87,-24.91,-45.92
+Trephina	Forge Maul	0.00071	5072	0,-11.76,-21.18,-4.71,-11.76,-10.59,-16.47
+Trephina	Runeforged Forge Maul	0.1628	45	0,-2.67,1.88,-7.1,36.54,12.33,-1.32
+Twisted Empyrean	Aberrant Sledge	4	833	0,-16.67,0,33.33,0,0,-33.33
+Twisted Empyrean	Runemastered Aberrant Sledge	3	281	0,0,233.3,166.7,100,100,0
+Tyranny's Grip	Ironhead Spear	0.00071	12542	0,-6.98,-23.59,-73.09,-75.08,-74.75,-76.41
+Tyranny's Grip	Runeforged Ironhead Spear	0.1066	262	0,-2.67,-22.58,-7.1,4.69,-17.07,-35.36
+Tyranny's Grip	Runemastered Ironhead Spear	0.217	776	0,-2.67,-31.18,-17.42,-22.45,-20.12,-41.52
+Uhtred's Chalice	Transcendent Mana Flask	0.3881	4274	0,-1.38,64.37,95.96,113.5,59.15
+Umbilicus Immortalis	Rawhide Belt	0.00235	7918	0,-75.66,-77.3,-74.34,-75.99,-75,-22.7
+Undying Hate	Timeless Jewel	1.62	9452	0,100,130.5,137.5,100,62.28
+Unforeseen Consequences	Abyss Tablet	1.4	2757	0,96.7,81.52,84.16,101.5,83.48
+Ungil's Harmony	Azure Amulet	0.00074	9813	0,-11.9,145.2,-4.76,-13.1,-10.71,-11.9
+Valako's Roar	Topaz Charm	0.00273	10726	0,-8.25,-14.78,-15.12,-0.69,-6.19
+Valako's Vice	Plate Gauntlets	0.00254	9446	0,3.45,6.03,-4.74,9.48
+Valako's Vice	Runemastered Plate Gauntlets	0.06065	62	0,59.56,108.6,-29.06
+Veil of the Night	Martyr Crown	0.00293	605	0,-31,-67.43,-28.11,-64.66
+Veil of the Night	Runemastered Martyr Crown	0.4309	16	0,-9.13,-27.26,-29.51
+Veilpiercer	Amethyst Ring	0.003	3651	0,-9.55,-57.8,-10.03,-12.74,34.71,-52.23
+Venopuncture	Iron Ring	0.00327	5480	0,-6.58,-12.83,-6.91,-9.87,-7.24,7.57
+Ventor's Gamble	Gold Ring	0.003	96837	0,244.8,-45.81,3.06,367,-82.73,-93.88
+Vestige of Darkness	Runemastered Tenebrous Crown	0.4365	66	0,18.03,42.81,2.1
+Vestige of Darkness	Tenebrous Crown	0.00596	6552	0,109.8,-2.17,115.9
+Vigilant View	Emerald Ring	0.003	2130	0,-9.55,-15.61,-9.87,-12.74,-10.19,-4.46
+Vile Communion	Lapis Amulet	0.00235	1231	0,-6.58,-18.75,-16.45,-9.87,-27.3,-22.7
+Viper's Pledge	Bloodletting Dagger	0.05921	7013	0,24.21,-14.01,9.76,-11.66,-14.2,275.2
+Viper's Pledge	Runeforged Bloodletting Dagger	1	65	0,-25.38,-52.36,-25.38,-25.97,-28.11,-25.38
+Vis Mortis	Runemastered Scholar's Raiment	0.5458	33	0,-14.83,-8.42,-45.42
+Vis Mortis	Scholar's Raiment	0.00298	1477	0,5.07,-2.17,7.97
+Visage of Ayah	Beaded Circlet	0.00254	8349	0,-4.76,-2.38,-12.3,0.79
+Visage of Ayah	Runemastered Beaded Circlet	0.04634	35	0,0,42.81,41.87,8.4
+Visions of Paradise	Irradiated Tablet	3.44	792	0,0,9.55,-18.6,-4.67,14.53
+Voices	Sapphire	822.7	59	0,30.39,59.37,128.1,68.03,87.57
+Voll's Protector	Plated Vestments	0.00293	1608	0,3.62,-2.17,13.77,6.16
+Voll's Protector	Runemastered Ironclad Vestments	0.4246	21	0,-32.32,212.4,210.3
+Voltaxic Rift	Fanatic Bow	0.02389	2827	0,-12.25,-52.22,-49.15,-12.64,-51.34,-15.88
+Vow of Naoma	Runemastered Wayfarer Jacket	0.1091	47	0,18.41,92.8,27.63
+Vow of Naoma	Wayfarer Jacket	0.00067	6598	0,-65.52,-68.53,-63.79,-71.12
+Waistgate	Heavy Belt	0.003	10560	0,-9.55,-15.61,-19.11,-21.97,-10.19,-4.46
+Waistgate	Runemastered Heavy Belt	0.9821	106	0,-3.26,4.8,11.25,53.36,120.4,116.4
+Wake of Destruction	Runemastered Secured Leggings	0.6065	74	0,31.82,43.84,2.81
+Wake of Destruction	Secured Leggings	0.00596	8636	0,57.43,-51.09,7.97
+Wandering Reliquary	Runemastered Steel Plate	0.02682	41	0,116.6,89.4,-37.26
+Wandering Reliquary	Steel Plate	0.00067	6504	0,12.33,1.37,-8.22
+Wanderlust	Runemastered Wrapped Sandals	0.09933	56	0,18.41,7.33,16.18
+Wanderlust	Wrapped Sandals	0.00298	4682	0,99.28,98.55,-2.17,7.97
+Waveshaper	Runemastered Tideseer Mantle	0.2182	84	0,44.37,42.81,70.17
+Waveshaper	Tideseer Mantle	0.00376	12098	0,2.16,6.03,62.07
+Whisper of the Brotherhood	Sapphire Ring	0.00327	5556	0,-9.55,-15.61,-19.11,-12.74,-8.28,4.14
+Widow's Reign	Knight Armour	0.00384	2534	0,23.28,6.03,77.59,65.52
+Widow's Reign	Runemastered Knight Armour	0.06065	31	0,-39.84,34.87,-21.18
+Widowhail	Crude Bow	0.00071	19345	0,-6.98,-23.59,-14.62,-15.28,-74.75,-76.41
+Widowhail	Runeforged Crude Bow	0.4774	49	0,-45.67,-49.29,-14.26,-34.55,-7.7,29.27
+Window to Paradise	Barricade Tower Shield	0.00075	5370	0,-4.76,-64.29,-81.75,-70.24
+Window to Paradise	Runemastered Barricade Tower Shield	0.06042	27	0,14.8,-15.03,-3.86,-4.9
+Windripper	Greatbow	0.02687	6494	0,-2.67,3.23,-29.98,-32.38,6.55,-34.83
+Windscream	Feathered Sandals	0.0264	6858	0,146,-1.6,128.8,92.42
+Windscream	Runemastered Feathered Sandals	0.6004	52	0,38.6,-24.79,-6.36
+Wings of Caelyn	Runemastered Rusted Greathelm	0.06065	24	0,-37.98,-66.15,-22.39
+Wings of Caelyn	Rusted Greathelm	0.00298	2250	0,5.07,-2.17,7.97
+Winter's Bite	Glass Shank	0.07166	6064	0,-2.67,-1.94,-30.79,-30.21,-2.83,-13.1
+Winter's Bite	Runeforged Glass Shank	1	69	0,-50,-28.29,-42.14,-42.45,0,-50
+Wondertrap	Runemastered Silk Slippers	0.1091	54	0,8.28,185.6,27.63
+Wondertrap	Silk Slippers	0.00376	6987	0,9.48,6.03,62.07
+Wraeclast Besieged	Breach Tablet	0.00603	17395	0,2.93,156.1,92.5,4.57,10.24
+Wulfsbane	Painted Tower Shield	0.00075	4403	0,-5.48,1.37,-8.22,2.74
+Wulfsbane	Runemastered Painted Tower Shield	0.06065	25	0,8.28,42.81,41.87
+Xoph's Blood	Amber Amulet	0.1095	7788	0,-2.38,-27.35,-8.22,42.96,-9.22,-33.64
+Yoke of Suffering	Bloodstone Amulet	0.1642	12671	0,-34.92,-38.65,-59.21,-52.35,21.03,32.73
+Yriel's Fostering	Runemastered Strider Vest	0.4474	13	0,31.05,66.19,21.79
+Yriel's Fostering	Strider Vest	0.00298	2894	0,5.07,-2.17,7.97
+Zaida's Longevity	Ring	0.5475	228	0,-50,-50.4,-50,-50,-62.54,-72.62
+Zalatl's Ire	Condemned Talisman	0.04479	4822	0,-35.11,-65.59,-58.71,-53.47,-60.01,-63.79
+Zerphi's Genesis	Heavy Belt	0.003	3793	0,-9.55,-15.61,-19.11,-21.97,-29.62,-4.46
+Zerphi's Serape	Reckoner Jacket	0.02933	4032	0,-33.1,26.27,-26.57,-31.39
+Zerphi's Serape	Runemastered Reckoner Jacket	1.78	29	0,0,0,78.31
+L	HC Conquerors of Wraeclast
+Ab Aeterno	Grand Cuisses	0.1089	8	0,-5.74,-55.01,-54.61,-49.04,-51.21
+Abyssus	Goliath Greathelm	0.2976	119	0,15.86,87.46,129.6,60.94,33.31
+Adonia's Ego	Siphoning Wand	0.1091	74	0,1.05,-33.58,-35.83,-51.59,35.76,-14.75
+Aegis Aurora	Deified Crest Shield	2	64	0,42.98,-26.68,-33.12,-26.68,-26.68
+Against the Darkness	Time-Lost Diamond	2.9	172	0,-23.68,5.26,-47.37,-47.37,-23.68
+Agnar	Runemastered Vampiric Longsword	12.5	16	0,39.82,23.89,6.19,2.65,10.62
+Agnar	Vampiric Longsword	18.6	37	0,16.47,5.29,0,17.06,5.88,9.41
+Ako's Answer	Barrier Quarterstaff	0.05742	58	0,-2.31,-3.69,-2.06,40.38,157.9,30.12
+Alkem Eira	Blazon Crest Shield	0.05951	210	0,-2.6,-6.18,13.87,33.04,32.24
+Alpha's Howl	Plumed Cap	0.2976	92	0,84.38,1.54,-4.35,0.59,-44.45
+Alpha's Howl	Runemastered Plumed Cap	1	1	0,0,0,0
+Amor Mandragora	Changeling Talisman	0.05742	240	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Ancestral Arbalest	Piercing Crossbow	0.534	14	0,15,12.96,131.2,54.42,538.1,505
+Andvarius	Gold Ring	0.287	151	0,676.1,67.37,321.2,225.9,122.7
+Anoint in Blood	Irradiated Tablet	6.4	17	0,-42.4,-83.84,-92.56,-95.84,-94.88
+Apep's Supremacy	Voodoo Focus	0.0587	75	0,-50.91,-53.14,-42.61,-32.94,-34.25
+Apron of Emiran	Hermit Garb	0.05951	156	0,-1.81,-6.27,14.78,34.12,33.31
+Apron of Emiran	Runemastered Hermit Garb	1	1	0,0,0,0,0,0
+Arakaali's Gift	Antidote Charm	0.0574	265	0,5.19,2.14,57.95,43.77,33.64
+Arvil's Wheel	Hardwood Targe	0.05951	90	0,-1.81,-6.27,14.78,34.12,33.31
+Ashcaller	Searing Wand	0.4019	150	0,7.46,-46.5,-12.94,-37.61,-9.49,1.2
+Ashrend	Pathfinder Coat	0.05951	47	0,-1.81,-6.27,14.78,34.12,33.31
+Ashrend	Runemastered Pathfinder Coat	0.3605	1	0,-1.81,-6.27,14.78,34.12,34.61
+Asphyxia's Wrath	Broadhead Quiver	0.4761	107	0,-35.72,-37.45,-32.44,-20.17,-29.47
+Assailum	Closed Helm	0.05951	30	0,-2.6,10.89,54.92,39.64,-33.88
+Astramentis	Stellar Amulet	12	33	0,-9.09,-18.18,-26.36,-6.36,9.09
+Atsak's Sight	Runemastered Veiled Mask	0.3004	1	0,22.47,43.09,43.62
+Atsak's Sight	Veiled Mask	0.0587	164	0,-1.81,-6.27,14.78,34.12,31.5
+Atziri's Acuity	Moulded Mitts	0.1726	94	0,197.9,29.28,18.74,38.74,33.31
+Atziri's Contempt	Pronged Spear	0.2239	94	0,-2.31,-3.69,-2.06,40.38,5.89,1.49
+Atziri's Disdain	Gold Circlet	0.05951	401	0,-1.81,-6.27,14.78,34.12,33.31
+Atziri's Rule	Reflecting Staff	0.05742	62	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Atziri's Splendour	Sacrificial Regalia	0.2404	187	0,-15.31,-41.42,-13.91,-16.18,-32.69
+Atziri's Step	Cinched Boots	0.119	124	0,9.73,-40.62,-56.76,-83.16,-66.52
+Aurseize	Layered Gauntlets	0.1131	75	0,-1.81,-6.27,14.78,34.12,26.65
+Beacon of Azis	Solar Amulet	0.0574	324	0,-1.05,2.47,57.95,43.54,33.64
+Beetlebite	Threaded Shoes	0.06009	180	0,-1.81,-6.27,14.78,34.12,34.61
+Beira's Anguish	Dousing Charm	0.0574	122	0,5.19,2.14,-21.02,-28.11,-33.18
+Belly of the Beast	Explorer Armour	0.4166	40	0,6.26,3.65,-21.38,-8.14,27.83
+Belly of the Beast	Runemastered Explorer Armour	5	2	0,296.2,333.1,280.8
+Belmund's Bandolier	Loaded Belt	0.1665	70	0,-47.92,-46.07,-16.86,113.2,104
+Belmund's Bane	Winged Dagger	3	66	0,-12.5,-12.5,-30,-50,-62.5,-62.5
+Benevolence	Commander Sword	17	44	0,34.29,70,57.14,100,157.1,142.9
+Berek's Grip	Two-Stone Ring	0.4018	67	0,42.49,120.3,105.3,43.54,-6.45
+Berek's Pass	Two-Stone Ring	0.5122	69	0,6.02,-1.92,24.1,0.48,-14.81
+Berek's Respite	Two-Stone Ring	0.287	66	0,41.36,75.66,125.6,0.48,-4.54
+Beyond Reach	Visceral Quiver	0.0587	57	0,66.91,-6.27,14.78,34.12,31.5
+Bijouborne	Double Belt	0.0574	84	0,-1.04,2.48,66.27,-26.48,-29.66
+Birth of Fury	Runemastered Stone Greaves	8.5	2	0,0,20,20,325,325
+Birth of Fury	Stone Greaves	0.1142	231	0,-1.81,78.09,129.6,168.2,155.8
+Birthright Buckle	Wide Belt	0.06655	472	0,-1.05,2.47,57.95,43.42,54.95
+Bitterbloom	Feathered Robe	0.05951	211	0,-1.81,-5.42,14.78,34.12,33.31
+Black Sun Crest	Runemastered Wrapped Greathelm	0.3004	1	0,-37.27
+Black Sun Crest	Wrapped Greathelm	0.0587	553	0,-3.43,-6.27,14.78,34.12,31.5
+Blackbraid	Fur Plate	0.2976	63	0,34.14,-20.79,13.17,88.9,-6.12
+Blackflame	Amethyst Ring	0.861	152	0,18.08,2.47,14.78,2.43,33.64
+Blackgleam	Fire Quiver	0.05951	217	0,-1.81,-5.42,14.78,34.12,33.31
+Blackheart	Iron Ring	0.1091	249	0,-1.05,2.47,57.95,39.67,26.96
+Blistering Bond	Ruby Ring	0.0574	181	0,-1.05,2.47,57.95,42.37,33.64
+Blood Price	Fierce Greathelm	0.1785	207	0,-1.81,-5.42,-13.91,0.59,-0.02
+Blood Price	Runemastered Fierce Greathelm	0.6249	2	0,22.47,50.25,49.35
+Blood of the Warrior	Gargantuan Life Flask	0.0574	272	0,5.19,2.14,57.95,42.56,33.64
+Bloodbarrier	Iron Buckler	0.05951	31	0,-1.81,87.46,14.78,34.12,33.31
+Blueflame Bracers	Goldcast Cuffs	0.119	247	0,-1.81,-6.27,14.78,27.41,33.31
+Blueflame Bracers	Runemastered Goldcast Cuffs	30	1	0,0,0,0,-28.16,2900
+Bluetongue	Shortsword	0.05742	220	0,-2.31,-3.69,-2.06,35.76,30.12
+Bonemeld	Gold Amulet	0.0574	411	0,-1.05,2.47,57.95,39.67,33.64
+Bones of Ullr	Lattice Sandals	0.2976	312	0,8,-27.1,0.76,-25.49,-25.94
+Bones of Ullr	Runemastered Lattice Sandals	2	4	0,-35.02,-45.1,-44.63,0,0
+Brain Rattler	Studded Greatclub	0.2699	28	0,24.38,22.62,24.7,78.74,78.82,678.6
+Bramblejack	Rusted Cuirass	0.06009	221	0,-1.81,-6.27,14.78,34.12,34.61
+Breath of the Mountains	Sapphire Charm	0.0574	322	0,5.19,2.14,57.95,43.77,33.64
+Briarpatch	Laced Boots	0.05951	103	0,-1.81,-6.27,14.78,34.12,33.31
+Briskwrap	Rhoahide Coat	0.06773	361	0,94.74,92.63,87.99,55.38,51.72
+Bristleboar	Leather Vest	0.05951	180	0,-1.81,-6.27,14.78,34.12,33.31
+Bronzebeard	Horned Crown	0.05951	132	0,-1.81,-6.27,14.78,34.12,33.31
+Brutus' Lead Sprinkler	Morning Star	5	37	0,-33.75,-25,-37.5,-37.5,-37.5,-37.5
+Brutus' Lead Sprinkler	Runeforged Morning Star	5	1	0,-58.33
+Brynhand's Mark	Wooden Club	0.05742	402	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Bursting Decay	Unset Ring	20	1	0,35.9,33.33,284.6,412.8
+Bushwhack	Lizardscale Boots	0.05951	316	0,-1.81,-6.27,14.78,34.12,33.31
+Byrnabas	Wide Belt	0.4535	54	0,137.5,365.7,181.2,126.8,111.2
+Cadiro's Gambit	Primed Quiver	2.86	41	0,0,-30.27,-33.33,-22.37,-4.78
+Caged Mammoth	Titan Mitts	0.06009	217	0,-1.81,-6.27,14.78,34.12,34.61
+Calgyra's Arc	Ornate Buckler	0.05951	89	0,-1.81,-6.27,14.78,34.12,33.31
+Call of the Brotherhood	Topaz Ring	0.0574	148	0,-1.05,2.47,57.95,43.54,33.64
+Candlemaker	Runemastered Sombre Gloves	0.7211	1	0,-12.89,-16.18,-27.89
+Candlemaker	Sombre Gloves	0.4206	209	0,-39.66,-42.93,-49.34,-25.07,-47.36
+Carnage Heart	Amber Amulet	0.1148	51	0,-1.05,2.47,57.95,-6.88,-10.9
+Carrion Call	Engraved Focus	0.05951	80	0,-1.81,-5.42,14.78,34.12,33.31
+Cat O' Nine Tails	Utility Belt	0.0574	104	0,-1.05,2.47,57.95,43.54,33.64
+Chainsting	Hunting Spear	0.05742	120	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Chernobog's Pillar	Blacksteel Tower Shield	0.5951	147	0,-2.6,-15.56,13.87,31.71,32.24
+Chober Chaber	Leaden Greathammer	0.05742	263	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Chober Chaber	Runeforged Leaden Greathammer	0.5053	7	0,6698,6698,1456,5112,1045
+Choir of the Storm	Jade Amulet	0.0574	87	0,-1.05,2.47,57.95,39.67,33.64
+Clear Skies	Delirium Tablet	0.05933	267	0,-2.13,-6.18,-5.69,28.31,31.84
+Cloak of Defiance	Havoc Raiment	0.06546	42	0,17.83,87.46,14.78,356,46.64
+Cloak of Flame	Runemastered Silk Robe	2.1	1	0
+Cloak of Flame	Silk Robe	0.3004	119	0,12.41,22.25,66.35,94.37,-2.46
+Coat of Red	Chain Mail	0.05951	326	0,-2.6,-6.18,13.87,33.04,32.24
+Collapsing Horizon	Aeonic Quarterstaff	0.5635	17	0,9.33,-61.35,-71.82,-12.35,-21.87,-26.51
+Constricting Command	Viper Cap	0.1761	114	0,-3.78,87.46,106.6,34.12,-21.1
+Controlled Metamorphosis	Diamond	2	80	0,7.5,50,25,0,-50
+Cornathaum	Heavy Crown	0.119	31	0,-1.81,-39.08,14.78,34.12,33.31
+Corona of the Red Sun	Warrior Greathelm	0.0587	146	0,-1.81,-6.27,14.78,34.12,31.5
+Corpsewade	Iron Greaves	0.05951	248	0,-1.81,-6.27,14.78,34.12,33.31
+Cospri's Will	Assassin Garb	0.119	87	0,-2.6,-10.87,8.18,26.39,32.24
+Couture of Crimson	Gilded Vestments	0.119	100	0,55.02,-1.34,20.82,41.17,40.32
+Coward's Legacy	Mail Belt	0.861	115	0,16.76,2.47,26.36,39.67,100.5
+Cracklecreep	Ruby Ring	0.0574	199	0,97.9,2.47,57.95,43.54,33.64
+Cradle of Blood	Anemic Flask	0.729	138	0,33.1,18.79,18.79,18.79,-13.4
+Crest of Ardura	Jingling Crest Shield	0.05951	107	0,-1.81,-6.27,14.78,34.12,33.31
+Crown of Eyes	Vermeil Circlet	0.8805	99	0,-2.47,-18.77,-23.48,-19.53,31.5
+Crown of Thorns	Twig Circlet	0.0587	470	0,-1.81,-6.27,14.78,34.12,31.5
+Crown of the Pale King	Cultist Crown	0.05951	144	0,-1.81,-5.42,14.78,34.12,33.31
+Crown of the Victor	Iron Crown	0.238	32	0,-26.36,-29.7,-13.91,0.59,33.31
+Cruel Hegemony	Overseer Tablet	0.1187	125	0,95.73,87.64,-5.69,156.6,163.7
+Cursecarver	Acrid Wand	0.05742	165	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Daevata's Wind	War Spear	0.05742	192	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Daresso's Defiance	Gladiator Armour	0.05951	277	0,-1.81,-6.27,14.78,34.12,33.31
+Daresso's Defiance	Runemastered Gladiator Armour	1	1	0,0,-50
+Darkness Enthroned	Fine Belt	0.0574	608	0,-1.05,2.47,57.95,39.67,33.64
+Darkray Vectors	Braced Sabatons	0.05951	64	0,-2.6,-53.09,-43.07,-33.48,-33.88
+Death Articulated	Ornate Gauntlets	5	4	0,-30,-50,10,4,-50
+Death Rush	Emerald Ring	0.0574	242	0,-1.05,2.47,57.95,39.67,33.64
+Death's Hand	Clasped Sceptre	0.05742	311	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Death's Harp	Dualstring Bow	0.05555	24	0,6.05,318.2,219,52.4,47.38,36.65
+Deathblow	Doubled Gauntlets	0.119	35	0,-11.64,-5.42,72.18,107.1,33.31
+Deathrattle	Twig Focus	0.0587	219	0,-1.81,-6.27,14.78,34.12,31.5
+Decree of Acuity	Ancient Visor	0.4761	92	0,-0.61,-5.22,16.19,34.4,7.95
+Decree of Flight	Ancient Leggings	1	57	0,-28.91,30.12,24.67,60.55,62.21
+Decree of Loyalty	Ancient Mail	0.2976	65	0,192.2,181.5,355.5,418.9,561.2
+Defiance of Destiny	Jade Amulet	1.59	68	0,100,50,93.92,0,-20.5
+Deidbell	Elite Greathelm	0.05951	160	0,-1.81,-5.42,14.78,34.12,33.31
+Demon Stitcher	Intricate Gloves	0.05951	188	0,-1.81,-6.27,14.78,34.12,33.31
+Dionadair	Splintered Tower Shield	0.06009	265	0,-1.81,-6.27,14.78,34.12,34.61
+Doedre's Damning	Lazuli Ring	0.287	53	0,88.01,99.81,57.95,39.67,234.1
+Doedre's Tenure	Stitched Gloves	0.06009	242	0,-1.81,-6.27,14.78,34.12,34.61
+Doomfletch	Composite Bow	0.7981	20	0,-6.89,-36.25,-56.78,-19.46,100,-20.19
+Doomgate	Braced Tower Shield	0.05951	270	0,-2.6,-6.18,13.87,33.04,32.24
+Doryani's Prototype	Runemastered Scale Mail	1	1	0,0,0,0,0,0
+Doryani's Prototype	Scale Mail	0.06009	32	0,-1.81,-6.27,14.78,315.8,34.61
+Double Vision	Dyad Crossbow	0.05742	253	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Dreadfist	Bolstered Mitts	0.05951	152	0,-2.6,-6.18,13.87,33.04,32.24
+Dreadroar	Bloodstone Amulet	0.0574	116	0,-1.05,2.47,57.95,39.67,33.64
+Dream Fragments	Sapphire Ring	0.4592	81	0,-14.65,-35.96,-3.25,7.65,33.64
+Dreamer's Benediction	Spiral Wraps	0.06009	135	0,-1.81,87.46,14.78,34.12,34.61
+Drillneck	Penetrating Quiver	0.119	86	0,-1.81,-6.27,14.78,34.12,33.31
+Duality	Runemastered Warding Quarterstaff	0.5685	76	0,0,0,0,0,0,-43.15
+Duality	Warding Quarterstaff	0.5742	145	0,100,100,0,0,0,-42.58
+Dunkelhalt	Leather Buckler	0.05951	292	0,-30.4,275.2,359.6,437,433.7
+Dusk Vigil	Ashen Staff	0.05742	312	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Duskblight	Bold Sabatons	0.05951	348	0,-2.6,-6.18,13.87,33.04,32.24
+Duskblight	Runemastered Bold Sabatons	32.5	4	0,-59.88,-59.88,-80.54
+Dustbloom	Runemastered Studded Vest	0.3004	1	0,22.47,-28.45,-28.19
+Dustbloom	Studded Vest	0.06009	204	0,-1.81,-6.27,14.78,34.12,34.61
+Earthbound	Voltaic Staff	0.05742	210	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Edge of Confluence	Arced Blade	0.05742	277	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Edyrn's Tusks	Iron Cuirass	0.05951	179	0,-1.81,-6.27,14.78,34.12,33.31
+Effigy of Cruelty	Antler Focus	0.05951	45	0,-2.6,-6.18,13.87,33.04,32.24
+Elevore	Hunter Hood	0.08122	15	0,-31.85,195.1,321.2,146.1,233.8
+Elysium	Sickle Sword	0.05742	220	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Empire's Grasp	Titan Mitts	0.06009	143	0,-1.81,-6.27,14.78,34.12,34.61
+Enezun's Charge	Volatile Wand	0.00447	237	0,1086,1070,12.42,38.79,36.36,35.45
+Enfolding Dawn	Pilgrim Vestments	0.119	320	0,-6.72,-6.27,-42.61,-32.94,33.31
+Enfolding Dawn	Runemastered Pilgrim Vestments	0.9507	6	0,0,-29.08,-23.14,-8.03,-4.93
+Erian's Cobble	Guarded Helm	0.05951	235	0,-1.81,-6.27,14.78,34.12,33.31
+Ervig's Cane	Druidic Staff	0.1608	51	0,-2.31,-3.69,-2.06,40.38,35.76,264.3
+Eshtera's Path	Ring	18.6	4	0,257.1,121.4,32.86,32.86
+Essentia Sanguis	Furtive Wraps	0.5594	39	0,-26.36,-29.7,43.48,17.35,56.64
+Eventide Petals	Runemastered Veridical Chain	0.7444	5	0,0,0,-45,-45,-62.78
+Eventide Petals	Veridical Chain	0.2239	81	0,-44.59,0.42,57.95,43.54,4.24
+Evergrasping Ring	Pearl Ring	0.06757	488	0,6.14,7.08,-20.2,-20.55
+Eye of Chayula	Gold Amulet	0.0574	71	0,-1.05,2.47,57.95,39.67,33.64
+Eyes of the Runefather	Runemastered Venerable Defender	1.32	7	0,0,4.76,-34.08,-45.25,-37.13
+Eyes of the Runefather	Venerable Defender	0.0587	103	0,-1.81,-6.27,14.78,34.12,31.5
+Ezomyte Peak	Soldier Greathelm	0.06009	206	0,-1.81,-6.27,14.78,34.12,34.61
+Facebreaker	Stocky Mitts	0.2944	57	0,-1.81,-6.27,-28.26,-32.94,-17.55
+Fairgraves' Curse	Artillery Bow	0.05742	341	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Feathered Fortress	Crescent Targe	0.05951	178	0,-1.81,-5.42,14.78,34.12,33.31
+Fellflight	Stellar Amulet	0.0574	160	0,-50.52,-48.77,-21.02,-28.23,-33.18
+Fidelio	Shaded Mask	0.1202	28	0,-1.81,87.46,129.6,114.6,169.2
+Fireflower	Solar Amulet	0.1722	165	0,-30.73,-48.77,10.57,-28.23,-59.91
+Fixation of Yix	Stellar Amulet	0.0574	78	0,-1.05,-48.77,57.95,43.54,-33.18
+Flesh Crucible	Diamond	4.7	91	0,-60,-66.67,-66.67,-66.67,-68.67
+Font of Power	Omen Sceptre	0.05742	268	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+For Utopia	Stone Charm	0.9347	23	0,56.48,61.69,52.15,51.13
+Forgotten Warden	Primal Markings	0.2976	136	0,30.91,24.97,49.22,78.82,122.2
+Forgotten Warden	Runemastered Primal Markings	2	1	0,0,0,0,0,0
+Forsaken Bangle	Amethyst Charm	0.287	69	0,5.19,104.3,163.2,134.8,122.7
+Foxshade	Quilted Vest	0.05951	94	0,-1.81,-6.27,14.78,34.12,33.31
+Foxshade	Runemastered Quilted Vest	3	1	0,0,0,0,0,0
+Freedom of Faith	Ritual Tablet	0.534	278	0,-11.03,-23.24,-22.84,16.65,7.87
+From Nothing	Diamond	0.2386	382	0,-1.53,-34.32,-24.55,-48.68,-46.99
+Frostbreath	Runeforged Slim Mace	0.6316	1	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Frostbreath	Slim Mace	0.05742	180	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Fury of the King	Ashbark Talisman	0.5742	55	0,-13.44,-14.67,-4.54,22.61,20.29,64.7
+Gamblesprint	Embossed Boots	0.05951	175	0,-1.81,-5.42,14.78,34.12,33.31
+Gatecrasher	Runeforged Sturdy Crossbow	1.3	4	0,-26.71,-50.03,-56.78,-28.32,0,30
+Gatecrasher	Sturdy Crossbow	0.06859	455	0,-2.31,-3.69,-2.06,40.38,35.76,55.43
+Geofri's Sanctuary	Revered Vestments	0.05951	419	0,-1.81,-6.27,14.78,34.12,33.31
+Ghostmarch	Threaded Shoes	0.1202	39	0,47.28,-6.27,14.78,34.12,34.61
+Ghostwrithe	Tattered Robe	0.6009	59	0,-1.81,-21.89,-23.48,0.59,12.18
+Gifts from Above	Prismatic Ring	0.0574	239	0,-1.05,2.47,57.95,39.67,33.64
+Glimpse of Chaos	Tribal Mask	0.2113	13	0,-6.32,-31,38.97,62.35,473.2
+Gloamgown	Elementalist Robe	0.05951	244	0,-1.81,-5.42,14.78,34.12,33.31
+Gloomform	Runemastered Waxed Jacket	1	6	0,31.62,30.5,82.09,82.66,95.67
+Gloomform	Waxed Jacket	0.0587	277	0,-1.81,-6.27,14.78,34.12,31.5
+Glowswarm	Lazuli Ring	0.0574	170	0,-1.05,2.47,57.95,39.67,33.64
+Goldrim	Felt Cap	0.4761	89	0,-2.8,-24.34,3.31,20.71,6.65
+Goldshaper	Construct Hammer	0.1148	117	0,-5.57,-6.9,-2.06,40.38,-9.49,-13.26
+Goregirdle	Plate Belt	0.1081	36	0,-5.76,-2.42,50.42,50.37,19.83
+Grand Spectrum	Emerald	4	17	0,15,95,125,100,0
+Grand Spectrum	Ruby	30	8	0,85.19,174.1,400,224.1,177.8
+Grand Spectrum	Sapphire	4	11	0,93.33,166.7,96.67,33.33,33.33
+Grasp of Undeath	Galvanic Wand	0.05742	396	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Gravebind	Rope Cuffs	0.119	37	0,-1.81,-29.7,14.78,34.12,33.31
+Greed's Embrace	Vaal Cuirass	0.0587	63	0,-48.33,-50.67,-39.59,-29.42,-30.79
+Greentusk	Sanctuary Sword	0.2297	603	0,-2.31,-3.69,40.38,8.61,4.09
+Greymake	Brimmed Helm	0.2321	107	0,-3.57,-25.88,-21.43,-20.17,-48.42
+Greymake	Runemastered Brimmed Helm	1	1	0,837.7,837.7,837.7,837.7,837.7
+Grip of Kulemak	Abyssal Signet	0.0574	1481	0,-47.92,-46.07,-16.86,47.03,-29.66
+Grip of Winter	Firm Bracers	0.1131	125	0,-1.81,-6.27,129.6,34.12,153.3
+Grip of Winter	Runemastered Firm Bracers	0.5951	1	0,-0.6
+Guiding Palm of the Eye	Shrine Sceptre	0.7637	34	0,25.89,7.01,25.89,-3.86
+Guiding Palm of the Heart	Shrine Sceptre	0.7809	24	0,61.86,16.94,18.92,143.8,84.32,26.4
+Guiding Palm of the Mind	Shrine Sceptre	0.8498	30	0,26.34,-3.69,27.32,197.9,51.07,28.38
+Hand of Weeping Black	Rattling Sceptre	0.1148	60	0,-37.48,-32.59,-41.24,-18.58,-45.7,-47.95
+Hand of Wisdom and Action	Spiral Wraps	1.47	16	0,23.57,180.3,52.39,204.8,124.4
+Hateforge	Moulded Mitts	12	2	0,48.05,1172,2081,2081
+Headhunter	Heavy Belt	119	15	0,1.5,-10,-10,17.83,-0.83
+Heart of the Well	Diamond	0.7038	1388	0,64.11,-9.31,25.12,28.31,4.26
+Heartbound Loop	Pearl Ring	0.0574	225	0,2.47,57.95,39.67,33.64
+Heatshiver	Velvet Cap	0.0587	30	0,-15.26,-6.27,56.16,34.12,31.5
+Heroic Tragedy	Timeless Jewel	10	73	0,7.69,-30.77,-23.85,-0.77,-23.08
+Hiltless	Arced Blade	0.05742	250	0,-2.31,-3.69,-51.03,-29.81,-32.12,-34.94
+Hinekora's Sight	Stellar Amulet	0.1148	148	0,-23.88,-21.18,102.5,6.73,-31.46
+Hinekora's Will	Stellar Amulet	0.5133	12	0,-43.46,-43.7,-31.67,-46.37,31.33
+Hoghunt	Felled Greatclub	0.06859	327	0,-2.31,-3.69,90.94,117.3,62.88,55.43
+Horns of Brynden	Runemastered Rusted Greathelm	0.5648	2	0,-1.81,-29.34,14.78,34.12,-2.67
+Horns of Brynden	Rusted Greathelm	0.1202	59	0,-50.91,-6.27,14.78,34.12,34.61
+Horror's Flight	Engraved Bracers	0.5653	46	0,-33.38,-25.4,-31.85,-53.3,-43.47
+Hrimnor's Hymn	Oak Greathammer	0.2871	40	0,-2.31,20.38,22.42,75.48,69.7,62.64
+Hrimnor's Hymn	Runeforged Oak Greathammer	2.2	3	0,-50,-45.45,-50,354.6,0
+Hrimnor's Hymn	Runemastered Oak Greathammer	3	5	0,-42.42,0,-21.21,3.03,-9.09,-9.09
+Hyrri's Ire	Adorned Coat	0.05951	90	0,-7.86,-25.96,-12.24,2.53,-46.36
+Hysseg's Claw	Familial Talisman	0.05742	180	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Icetomb	Mail Vestments	0.238	30	0,-11.63,-62.51,-64.42,-59.76,-46.68
+Icetomb	Runemastered Mail Vestments	3	1	0,0,0
+Idle Hands	Sectioned Bracers	0.06009	228	0,-1.81,-6.27,14.78,34.12,34.61
+Idol of Uldurn	Crimson Amulet	0.0574	46	0,-1.05,2.47,57.95,39.67,33.64
+Igniferis	Crimson Amulet	0.0574	241	0,-1.05,2.47,57.95,39.67,33.64
+Immaculate Adherence	Solar Amulet	1	8	0,-1.5,-1.2,0,0,0
+Indigon	Magus Tiara	0.05951	40	0,-46.4,-10.14,32.54,54.86,53.93
+Ingenuity	Utility Belt	0.0574	299	0,-1.05,2.47,57.95,43.54,33.64
+Innsmouth	Shabby Hood	0.06009	313	0,-1.81,-6.27,14.78,34.12,34.61
+Ironbound	Runeforged Warden Bow	6	1	0,-18,-48,-86,-72,-40
+Ironbound	Warden Bow	0.3445	71	0,-33.33,-66.67,-78.39,-87.61,-80.43,-88.52
+Irongrasp	Knight Armour	2.37	94	0,0,0,-10.33,-4.51,-40.79
+Irongrasp	Runemastered Knight Armour	5	1	0,0,0,0,0,0
+Ironride	Visored Helm	0.0587	29	0,79.85,71.69,110.3,145.7,140.9
+Jarngreipr	Ringmail Gauntlets	0.05951	117	0,96.37,-6.27,14.78,34.12,33.31
+Kalandra's Touch	Ring	50.4	15	0,116.4,75.44,41.23,46.2,47.37
+Kaltenhalt	Ridged Buckler	0.00407	319	0,-1.81,-6.27,6.32,34.12,-90.88
+Kaom's Heart	Conqueror Plate	3	19	0,42.86,53.06,-28.37,37.46,53.06
+Kaom's Roots	Monument Greaves	0.119	60	0,-1.81,-53.14,72.18,34.12,33.31
+Keelhaul	Linen Belt	0.0574	299	0,-1.05,2.47,57.95,39.67,33.64
+Keeper of the Arc	Runemastered Spiritbone Crown	0.4567	23	0,-15.56,-28.77,-19.65,-34.28,2.3
+Keeper of the Arc	Spiritbone Crown	0.1202	112	0,0.7,-6.27,-11.71,3.16,-30.97
+Killjoy	Buckled Wraps	0.05951	64	0,-2.6,-6.18,13.87,33.04,32.24
+Kitoko's Current	Jewelled Gloves	0.05951	244	0,-1.81,-6.27,14.78,34.12,33.31
+Lavianga's Spirits	Gargantuan Mana Flask	3.42	52	0,-4.55,-6.75,72.47,100.2,47.5
+Leer Cast	Hooded Mask	0.05951	105	0,-1.81,-53.14,-42.61,-32.94,-33.34
+Legionstride	Rough Greaves	0.05951	184	0,-1.81,-6.27,14.78,34.12,33.31
+Leopold's Applause	Embroidered Gloves	0.8926	71	0,-41.93,-38.98,40.7,80.27,7.51
+Levinstone	Topaz Ring	0.0574	66	0,-1.05,2.47,136.9,43.54,-33.18
+Lifesprig	Attuned Wand	0.05742	404	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Lightning Coil	Ancestral Mail	0.1131	79	0,-3.9,-6.18,13.87,33.04,25.63
+Ligurium Talisman	Lapis Amulet	0.0574	315	0,-1.05,2.47,57.95,39.67,33.64
+Liminal Coil	Twisted Wand	0.5283	17	0,-5.37,-9.72,-2.07,-3.49,14.54,274.1
+Lioneye's Glare	Heavy Bow	0.1723	54	0,-2.31,-3.69,-2.06,82.49,35.76,30.12
+Lochtonial Caress	Tempered Mitts	0.06009	230	0,-1.81,-6.27,14.78,34.12,34.61
+Loreweave	Ornate Ringmail	1.9	58	0,-16.67,-44.44,-72.22,-64.29,-47.22
+Loreweave	Runemastered Ornate Ringmail	11	1	0,-59.5,-70.25,-94.55,-90.91
+Luminous Pace	Straw Sandals	0.06009	217	0,-1.81,-6.27,14.78,34.12,34.61
+Lycosidae	Rampart Tower Shield	0.05951	142	0,-1.81,-6.27,14.78,34.12,33.31
+Mageblood	Utility Belt	551	42	0,4.18,-4,6.76,16.44,22.44
+Mahuxotl's Machination	Omen Crest Shield	0.1785	46	0,23.65,18.04,44.56,68.9,67.89
+Makoto	Cursed Blade	4.6	17	0,50,42.5,0,25,47.5,15
+Maligaro's Virtuosity	Fine Bracers	0.238	99	0,-27.51,-36.52,-23.73,-36.99,-64.21
+Maligaro's Virtuosity	Runemastered Fine Bracers	5	1	0,0,0,-16.67
+Marohi Erqi	Totemic Greatclub	0.8556	59	0,-2.31,-3.69,-2.06,40.38,126.6,93.87
+Mask of the Sanguimancer	Face Mask	0.05951	74	0,-1.81,-5.42,14.78,34.12,33.31
+Mask of the Stitched Demon	Feathered Tiara	0.05951	43	0,-1.81,-5.42,14.78,34.12,33.31
+Mastered Domain	Irradiated Tablet	0.06585	228	0,-2.13,-6.18,91.64,56.62,46.33
+Matsya	Crescent Quarterstaff	0.05742	37	0,-2.31,-3.69,-0.77,40.38,35.76,30.12
+Megalomaniac	Diamond	2	145	0,-3.33,-3.33,-3.33,-36.67,-33.33
+Meginord's Girdle	Rawhide Belt	0.0574	343	0,-1.05,2.47,57.95,39.67,33.64
+Melting Maelstrom	Ultimate Mana Flask	0.264	49	0,-0.76,-12.31,-25.49,-59.31,-42
+Midnight Braid	Linen Belt	0.0574	286	0,-1.05,2.47,57.95,39.67,33.64
+Mind of the Council	Death Mask	0.1785	26	0,-10.08,14.51,24.29,170.6,61.4
+Ming's Heart	Amethyst Ring	0.06757	562	0,-1.05,2.47,57.95,39.67,57.32
+Mist Whisper	Makeshift Crossbow	0.05742	274	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Mjölner	Runemastered Torment Club	14	3	0,0,-3.39,856.9,856.9,856.9,-33.01
+Mjölner	Torment Club	0.4594	75	0,-40.1,-42.31,4.98,6.79,-42.37,-50.9
+Molten Tenet	Plate Belt	0.1148	161	0,-1.05,70.78,158,81.58,-10.9
+Morior Invictus	Grand Regalia	5	144	0,0,33.33,-16.67,-33.33,-16.67
+Murkshaft	Toxic Quiver	0.1174	71	0,-1.81,-6.27,9.05,27.41,31.5
+Myris Uxor	Covert Hood	0.07141	33	0,-1.59,29.27,45.78,78.3,45.76
+Nascent Hope	Thawing Charm	0.287	69	0,5.19,27.68,57.95,43.77,67.05
+Nazir's Judgement	Runeforged Steelpoint Quarterstaff	0.4249	5	0,-50,-50,-50,-50,-78.75
+Nazir's Judgement	Steelpoint Quarterstaff	0.05742	110	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Nebuloch	Execratus Hammer	0.05742	71	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Necromantle	Bone Raiment	0.00774	432	0,3.03,-29.55,13.13,-32.32,95.45
+Ngamahu's Chosen	Ruby Charm	0.0574	107	0,15.72,2.14,57.95,43.77,33.64
+Nightfall	Glacial Fortress	0.2976	36	0,-25.26,-28.66,-14.34,0.09,-0.51
+Nightfall	Runemastered Glacial Fortress	3	1	0,0,0,0,0,0
+Nighthowl	Lunar Amulet	0.0574	91	0,-1.05,2.47,57.95,39.67,33.64
+Nightscale	Pauascale Gloves	0.05951	306	0,-1.81,-6.27,14.78,34.12,33.31
+Nightscale	Runemastered Pauascale Gloves	5	1	0,-1.38,1798,1798,1086,1086
+Nightwalker	Frayed Shoes	0.05951	365	0,-1.81,-6.27,14.78,34.12,33.31
+Nocturne	Wooden Buckler	0.0044	213	0,4.44,-59.89,-39.7,-63.93,-40.78
+Northpaw	Suede Bracers	0.1202	49	0,-1.81,-6.27,14.78,168.2,169.2
+Oaksworn	Sigil Crest Shield	0.06042	327	0,-1.81,-6.27,14.78,34.12,35.35
+Obern's Bastion	Stacked Sabatons	0.06009	198	0,-1.81,-6.27,14.78,34.12,34.61
+Olroth's Resolve	Ultimate Life Flask	0.1722	36	0,5.19,2.14,57.95,43.77,33.64
+Olrovasara	Torment Club	0.05742	134	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Opportunity	Ultimate Life Flask	1	38	0,5.19,2.14,57.95,43.77,132.8
+Original Sin	Amethyst Ring	2	92	0,-22.22,-44.44,-55.56,-66.67,-77.74
+Oro's Sacrifice	Twilight Longsword	0.2297	218	0,-18.87,-20.02,-33.6,-4.83,-7.96,-11.79
+Painter's Servant	Runemastered Torn Gloves	2	1	0
+Painter's Servant	Torn Gloves	0.0587	246	0,96.37,-6.27,129.6,34.12,31.5
+Pale Sovereign's Demand	Diamond	28	302	0,-11.11,11.11,38.89,33.33,55.56
+Pariah's Embrace	Cloaked Mail	0.05951	253	0,-2.6,-6.18,13.87,33.04,32.24
+Penance	Conscripted Instrument	0.2297	43	0,1.65,8.02,-23.24,-3.25,32.09,-29.67
+Perandus Seal	Gold Ring	0.0574	84	0,-1.05,2.47,57.95,39.67,33.64
+Perfidy	Knight Armour	0.5415	32	0,75.7,-21.78,73.69,58.83,59.62
+Periphery	Heartwood Shortbow	2.8	9	0,-6.9,3.45,3.45,-65.52,-41.38,-3.45
+Pillar of the Caged God	Long Quarterstaff	0.1091	75	0,-2.31,92.61,46.91,40.38,35.76,23.61
+Pillar of the Caged God	Runeforged Long Quarterstaff	1	5	0,7.14,-66.79,-65.7,-17.86,-28.57,-64.29
+Pillar of the Caged God	Runemastered Long Quarterstaff	5.5	2	0,121.4,0,0,0,-21.43
+Plaguefinger	Gauze Wraps	0.119	143	0,0.23,-41.42,-30.65,-44.12,-44.45
+Plaguefinger	Runemastered Gauze Wraps	0.3571	1	0
+Pledge of Absolution	Burnished Gauntlets	0.3392	48	0,194,623.3,2122,1244,653.8
+Polcirkeln	Sapphire Ring	0.0574	342	0,-1.05,2.47,57.95,43.54,33.64
+Powertread	Hunting Shoes	0.05951	98	0,47.28,-6.27,-42.61,-32.94,-33.34
+Pragmatism	Maji Platemail	1	69	0,20,40,22,0,-80
+Pragmatism	Runemastered Maji Platemail	2	1	0
+Prayers for Rain	Keth Raiment	0.05951	187	0,-1.81,-6.27,14.78,34.12,33.31
+Prism Guardian	Intricate Crest Shield	3.78	87	0,-0.26,-0.26,-25.2,-32.82,-5.72
+Prism of Belief	Diamond	0.05964	1794	0,-1.53,-6.18,-5.69,28.31,32.53
+Prized Pain	Iron Ring	0.2239	51	0,-1.05,2.47,57.95,53.64,73.74
+Quatl's Molt	Serpentscale Coat	0.1202	38	0,-1.81,-48.95,14.78,34.12,34.61
+Quecholli	Crumbling Maul	0.08212	31	0,81.47,19.97,22,74.88,-15.44,15.91
+Queen of the Forest	Smuggler Coat	0.3004	43	0,1.86,-57.72,-32.91,5.86,-24.11
+Quill Rain	Shortbow	0.1148	81	0,-2.31,39.64,46.91,103.6,103.6,30.12
+Radiant Grief	Lace Hood	0.119	467	0,-1.81,-6.27,-42.61,-32.94,33.31
+Radiant Grief	Runemastered Lace Hood	0.4166	9	0,77.97,-6.27,-3.58,-19.53,-6.68
+Rampart Raptor	Runeforged Tense Crossbow	1	11	0,-3.45,-4.81,2.49,2.84,8.92,31.75
+Rampart Raptor	Runemastered Tense Crossbow	1.66	5	0,-21.2,0,-37.5,-44.98,-46.05,-58.47
+Rampart Raptor	Tense Crossbow	0.05742	167	0,2.83,-49.31,-48.46,-26.12,-28.55,-31.52
+Rathpith Globe	Sacred Focus	1.68	46	0,61.73,0.42,85.54,100,68.25
+Rearguard	Blunt Quiver	0.06773	183	0,-2.6,-6.18,13.87,33.04,50.51
+Redbeak	Runeforged Shortsword	0.8752	2	0,0,0,-12.48
+Redbeak	Shortsword	0.05742	116	0,-2.31,-3.69,-2.06,35.76,30.12
+Redblade Banner	Heraldric Tower Shield	0.2976	77	0,-1.81,-6.27,49.22,78.82,122.2
+Redblade Banner	Runemastered Heraldric Tower Shield	11	1	0,10416,10416,5158
+Redemption	Trarthan Cannon	0.5627	53	0,-8.42,-24.76,21,46.96,6.06,-0.38
+Redflare Conduit	Anchorite Garb	0.05951	217	0,-2.6,-6.18,13.87,33.04,32.24
+Reins of the Lord	Scarlet Pendant	0.0574	137	0,51.04,56.41,57.97,-24.45,-29.66
+Revered Resin	Amber Amulet	0.0574	438	0,-1.05,2.47,57.95,39.67,33.64
+Reverie	Runemastered Shaman Mantle	0.4807	1	0,-38.81,-30.83,-19.18,-45.92
+Reverie	Shaman Mantle	0.2944	99	0,-21.45,-43.76,-31.13,-22.21,31.92
+Riptide	Seaglass Spear	0.2239	89	0,-2.31,-36.9,-8.03,87.25,74.98
+Rise of the Phoenix	Omen Crest Shield	0.1131	57	0,-1.81,-6.27,14.78,34.12,153.3
+Rite of Passage	Golden Charm	99.7	38	0,-9.09,-17.73,9.55,6.36,-9.36
+Rondel de Ezo	Plated Buckler	0.05951	167	0,-1.81,-6.27,14.78,34.12,33.31
+Rondel of Fragility	Lunar Amulet	0.0574	275	0,-1.05,2.47,57.95,39.67,33.64
+Runeseeker's Call	Runemastered Runic Fork	166.4	2	0,-11.25,-16.67,-25,-30.67
+Runeseeker's Call	Runic Fork	158.2	5	0,1.97,-20,-1.44,-1.33,-15.63
+Ryslatha's Coil	Ornate Belt	0.1148	182	0,-1.05,6,8.93,-3.68,-7.84
+Sable Edge	Covetous Blade	1.42	83	0,0,0,0,-2.15,-30.1,-52.72
+Sacred Flame	Shrine Sceptre	0.9459	20	0,80,0,0,-41.15,-15,-52.7
+Sacrosanctum	Corvus Mantle	0.1131	81	0,-50.05,-51.89,-70.8,-65.89,-35.57
+Sadist's Mercy	Flanged Mace	0.1723	161	0,32.86,188.9,-2.06,40.38,-18.55,-21.93
+Saffell's Frame	Emblem Crest Shield	0.1785	58	0,-1.81,117.5,359.1,288.9,299.9
+Saitha's Spear	Barbed Spear	0.2871	51	0,30.25,-3.69,63.23,129.3,126.3,116.9
+Sands of Silk	Shrouded Vest	0.06009	47	0,-1.81,-6.27,14.78,34.12,34.61
+Sandstorm Visage	Chain Tiara	1	3	0,-4.55,0,40.91,-36.36,-54.55
+Sanguine Diviner	Bone Wand	0.00447	298	0,-2.31,-3.69,-2.06,-89.62,35.76,-89.87
+Sanguis Heroum	Staunching Charm	0.1148	69	0,-47.4,2.14,57.95,-28.11,33.64
+Scold's Bridle	Jade Tiara	0.05951	48	0,34.12,28.03,56.79,83.2,82.1
+Screamcatcher	Roaring Staff	0.05742	383	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Sculpted Suffering	Runeforged Warpick	1	3	0,0,0,0,0,-45,-50
+Sculpted Suffering	Warpick	0.05742	176	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Season of the Hunt	Overseer Tablet	0.05933	64	0,-34.76,-68.73,-68.56,-57.23,-56.05
+Seed of Cataclysm	Lazuli Ring	0.0574	44	0,-1.05,10.15,42.37,46.66,-33.18
+Seeing Stars	Marching Mace	0.05742	58	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Serle's Grit	Kalguuran Forgehammer	0.05742	116	0,95.38,92.61,95.88,180.8,35.76,30.12
+Serle's Grit	Runeforged Kalguuran Forgehammer	0.5742	2	0,-56.78,-75.22,-42.58
+Serpent's Egg	Gold Amulet	0.1148	97	0,-1.05,2.47,57.95,39.67,33.64
+Serpent's Lesson	Tonal Focus	0.06009	30	0,-5.56,-30.8,14.78,34.12,34.61
+Seske's Spoon	Crone Knife	0.05742	192	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Seske's Spoon	Runeforged Crone Knife	0.1095	1	0,-4.49,-6.18,-9.96,-10.4,-9.6,-22.72
+Seven-League Step	Featherweight Boots	3.03	22	0,-25,0,-8.02,-1.21,-24.32
+Shackles of the Wretched	Aged Cuffs	0.05951	185	0,-2.6,-6.18,13.87,33.04,32.24
+Shankgonne	Covered Sabatons	0.05951	162	0,-2.6,-6.18,13.87,33.04,32.24
+Shattered Moon	Frigid Wand	0.2297	78	0,123,219.8,23,397.5,2774,980.3
+Shavronne's Satchel	Fine Belt	0.2296	73	0,-1.05,2.47,5.3,39.67,78.19
+Shiversting	Bastard Sword	0.05742	354	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Shiversting	Runeforged Bastard Sword	2	5	0,-27.64,-27.88,28.29,-53.45,-26.73,83.63
+Shyaba	Runeforged Temple Maul	0.7924	5	0,0,0,73.33,-56.67,-83.33,-86.79
+Shyaba	Temple Maul	0.05742	254	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Siegebreaker	Ornate Belt	0.01483	466	0,-4.26,-0.3,-55.81,-88.68,-65.47
+Sierran Inheritance	Marabout Garb	0.05951	45	0,-1.81,-6.27,14.78,34.12,33.31
+Sierran Inheritance	Runemastered Marabout Garb	0.5416	1	0,0,0,0,-40.17,-45.84
+Silks of Veneration	Arcane Raiment	0.119	59	0,-22.08,-62.47,-11.18,-46.78,-47.1
+Silverthorne	Spiked Buckler	0.01087	261	0,-1.81,-6.27,14.78,34.12,-75.65
+Sine Aequo	Grand Manchettes	6	7	0,-35.64,-45.54,-45.54,-65.35,-70.3
+Sire of Shards	Chiming Staff	0.05742	303	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Skin of the Loyal	Garment	1	26	0,0,-38.3,-33.33,-66.67,-66.67
+Skysliver	Runeforged Winged Spear	0.2738	1	0,-16.96,-41.36,-43.73,-44,-43.5,-51.7
+Skysliver	Winged Spear	0.05742	97	0,-2.31,-3.69,-34.71,-6.41,-54.75,-56.63
+Slivertongue	Runeforged Zealot Bow	3	1	0,0,0,0,-58.47,-58.96,0
+Slivertongue	Zealot Bow	0.05742	257	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Snakebite	Spined Bracers	0.1202	62	0,-1.81,-6.27,14.78,-32.94,34.61
+Snakepit	Pearl Ring	0.1091	160	0,44.85,53.7,136.9,102.5,26.96
+Solerai's Radiance	Plate Belt	0.4018	193	0,33.81,16.44,77.7,-38.1,6.31
+Solus Ipse	Grand Visage	0.2976	43	0,-8.68,-90.8,-74.38,-70.06,-70.24
+Sorrowshroud	Ascetic Garb	0.05951	102	0,42.38,-54.28,-44.52,-35.17,-35.56
+Soul Mantle	Runemastered Sacrificial Mantle	0.2464	2	0,-2.95,18.86,38.88,14.3
+Soul Mantle	Sacrificial Mantle	0.06009	179	0,-1.81,-6.27,14.78,34.12,34.61
+Soul Tether	Long Belt	0.06757	229	0,-1.05,2.47,57.95,39.67,57.32
+Spinehail	Penetrating Quiver	0.05951	74	0,42.37,-53.14,-42.61,-32.94,-33.34
+Spire of Ire	Helix Spear	0.2297	37	0,-2.31,-35.8,-34.71,35.71,-0.45,73.49
+Spiteful Floret	Nettle Talisman	0.03086	245	0,-2.31,-41.45,-33.63,-27.28,29.32,-30.07
+Spiteful Floret	Runemastered Nettle Talisman	5	1	0,0,0,0,0,0,0
+Splinter of Lorrata	Hardwood Spear	0.4019	24	0,-43.96,-42.6,-67.58,-43.01,-64.05,-59.81
+Splinter of Lorrata	Runeforged Hardwood Spear	4	1	0
+Splinterheart	Recurve Bow	0.05742	203	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Splinterheart	Runeforged Recurve Bow	1.4	5	0,0,0,-15,-50,-52.21,-30
+Stalwart Ode	Laminate Buckler	0.05951	147	0,-1.81,-6.27,14.78,34.12,33.31
+Starkonja's Head	Leatherbound Hood	0.05951	111	0,-48.33,-1.34,20.82,41.17,-29.84
+Stone of Lazhwar	Lapis Amulet	0.0574	142	0,-1.05,2.47,57.95,39.67,33.64
+Strugglescream	Stellar Amulet	0.4362	24	0,-2.15,-31.69,-12.25,-29.83,12.85
+Sunsplinter	Array Buckler	1.99	75	0,1.73,23.46,146.9,146.9,145.7
+Surefooted Sigil	Jade Amulet	0.1148	121	0,-68.12,-65.84,-64.9,-84.48,-70.3
+Surge of the Tide	Lumbering Talisman	0.05742	215	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Svalinn	Crucible Tower Shield	9	35	0,28.14,217.3,287.1,471.1
+Svalinn	Runemastered Crucible Tower Shield	29.8	8	0,-66.67,-20,-10.67,-28.67,-0.67
+Sylvan's Effigy	Stoic Sceptre	7	53	0,0,5,-12.5,0,-15,-12.5
+Tabula Rasa	Garment	1.07	16	0,-1.23,85.69,-2.64,7.77,7.12
+Tangletongue	Forked Spear	0.06859	340	0,-2.31,-3.69,-2.06,40.38,35.76,55.43
+Tangletongue	Runeforged Forked Spear	1	1	0,0,0,0,0,0,0
+Taryn's Shiver	Gelid Staff	0.2871	48	0,4.78,9.15,-2.06,40.38,35.76,116.9
+Tetzlapokal's Desire	Votive Raiment	0.0587	55	0,-1.81,-6.27,14.78,-32.94,-34.25
+The Adorned	Diamond	1.4	15	0,-8.94,377.9,139,282.3,234.5
+The Anvil	Bloodstone Amulet	0.0574	106	0,-0.11,8.88,67.84,-25.79,-29
+The Auspex	Exquisite Vest	0.119	50	0,-1.81,-21.18,14.78,-10.59,-11.13
+The Barrow Dweller	Rogue Armour	0.05951	375	0,-1.81,-6.27,14.78,34.12,33.31
+The Biting Gale	Full Plate	0.05951	163	0,-1.81,-6.27,14.78,34.12,33.31
+The Black Cat	Grounding Charm	0.1091	55	0,-21.11,2.14,14.52,-28.11,-36.52
+The Black Doubt	Hexer's Robe	0.05951	186	0,-1.81,-6.27,14.78,34.12,33.31
+The Black Insignia	Corsair Cap	0.05951	52	0,-2.6,-6.18,13.87,33.04,32.24
+The Blood Thorn	Wrapped Quarterstaff	0.06859	321	0,-2.31,-3.69,-2.06,40.38,35.76,55.43
+The Brass Dome	Champion Cuirass	0.1785	173	0,-4.55,-6.18,11.59,33.04,-20.65
+The Bringer of Rain	Decorated Helm	0.2976	89	0,-1.81,-5.42,-1.61,13.04,-4.78
+The Burden of Leadership	Tapestry Relic	0.0593	35	0,-2.13,-6.18,-5.69,29.2,31.78
+The Burden of Shadows	Chiming Staff	0.05742	52	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+The Burrower	Topaz Ring	0.0574	192	0,-1.05,2.47,57.95,42.37,33.64
+The Celestial Brace	Destroyer Mitts	0.1227	37	0,-24.78,-46.68,-15.67,7.22,9.95
+The Changing Seasons	Seal Relic	0.0593	25	0,-34.76,-68.73,-68.56,-56.93,-56.07
+The Coming Calamity	Heroic Armour	0.119	159	0,-34.54,-6.27,-23.48,-10.59,-11.13
+The Covenant	Altar Robe	0.119	47	0,-47.93,-5.34,-11.27,3.67,3.05
+The Dark Defiler	Rattling Sceptre	0.05742	261	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+The Desperate Alliance	Vase Relic	0.8302	46	0,-2.13,-6.18,-53.79,122.2,84.49
+The Devouring Diadem	Wicker Tiara	0.0587	183	0,-1.81,-6.27,14.78,34.12,31.5
+The Empty Roar	Cultist Greathammer	0.05742	142	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+The Empty Roar	Runeforged Cultist Greathammer	0.9785	2	0,-57.02,-57.49,-61.94,-49.73,-49.91,-51.07
+The Eternal Spark	Crystal Focus	0.05951	162	0,-1.81,-5.42,14.78,34.12,33.31
+The Everlasting Gaze	Azure Amulet	0.0574	284	0,-1.05,2.47,57.95,39.67,33.64
+The Fall of the Axe	Silver Charm	1.79	34	0,-33.04,-32.51,4.37,-20.83,-8.16
+The Fallen Formation	Lamellar Mail	35	21	0,-14.89,53.19,32.77,19.15,48.94
+The Fallen Formation	Runemastered Lamellar Mail	34	1	0
+The Flame of Hope	Tribal Bow	0.4594	300	0,-21.85,-35.8,-8.59,2.01,-9.49,-30.61
+The Flesh Poppet	Vicious Talisman	0.05742	76	0,-2.31,-51.85,-51.03,-29.81,-32.12,-34.94
+The Grand Project	Irradiated Tablet	6.23	56	0,186,40,40,40,24.59
+The Hallowed Monarch	Lavish Crown	20	26	0,-17.27,-9.09,-21.36,-5,-9.09
+The Hammer of Faith	Giant Maul	3	57	0,-18.37,-18.37,-18.37,22.45,-38.78
+The Hollow Mask	Hewn Mask	0.05951	161	0,-1.81,-6.27,14.78,34.12,33.31
+The Honoured Dead	Closed Helm	0.238	107	0,-35.07,-37.45,237.8,117.3,76.33
+The Infinite Pursuit	Bronze Greaves	0.05951	198	0,-2.6,-6.18,13.87,33.04,32.24
+The Knight-errant	Mail Sabatons	0.05951	173	0,-1.81,-6.27,14.78,34.12,33.31
+The Last Flame	Incense Relic	1901	2	0,-45.04,0,-22.5,-0.9,-4.95
+The Last Lament	Desolate Crossbow	0.1091	53	0,-2.31,-3.69,-2.06,33.36,35.76,23.61
+The Lethal Draw	Sacral Quiver	0.3065	32	0,165.1,35.91,14.78,101.2,243.3
+The Leviathan	Chieftain Cuirass	0.05951	88	0,-2.6,-6.18,-43.07,-33.48,-33.88
+The Master's Reach	Tethering Bands	140	16	0,7.76,-0.86,41.24,158.6,101.2
+The Mutable Star	Cleric Vestments	0.119	59	0,-42.35,-61.71,-53.52,-45.7,-46.02
+The Ordained	Grand Spear	1	21	0,100,0,0,0,0,0
+The Pandemonius	Lapis Amulet	0.1722	91	0,-1.05,2.47,61.17,-14.49,-18.18
+The Peacemaker's Draught	Amphora Relic	0.0593	44	0,82.87,137.9,139.1,227.6,234.1
+The Prisoner's Manacles	Kalguuran Cuffs	0.05951	116	0,-1.81,-6.27,14.78,34.12,33.31
+The Rat Cage	Runemastered Scout's Vest	5	1	0,0,0,0,25
+The Rat Cage	Scout's Vest	0.06009	192	0,-1.81,-6.27,14.78,34.12,34.61
+The Raven's Flock	Perching Staff	0.4594	36	0,-19.18,-12.01,-9.81,63.02,12.32,-25.11
+The Sands of Time	Chronal Sceptre	0.2871	35	0,-27.64,-28.66,30.58,160,151.4,141
+The Searing Touch	Pyrophyte Staff	0.5742	168	0,7.34,-32.42,-39.49,-19.46,-34.1,-42.58
+The Sentry	Gothic Quarterstaff	0.05742	299	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+The Sentry	Runemastered Gothic Quarterstaff	5	1	0,0,0,0,0,0,0
+The Smiling Knight	Cowled Helm	0.05951	138	0,-1.81,-5.42,14.78,34.12,33.31
+The Sunken Vessel	Knight Armour	0.01588	432	0,-4.32,-73.28,-59.88,-70.59,-64.43
+The Surrender	Vaal Tower Shield	0.1174	81	0,-1.81,-6.27,14.78,27.41,31.5
+The Taming	Prismatic Ring	4	24	0,25,0,0,22.5,0
+The Thaumic Draw	Volant Quiver	0.0587	57	0,-1.81,-6.27,14.78,302.4,31.5
+The Three Dragons	Solid Mask	0.06009	217	0,-1.81,-6.27,14.78,34.12,34.61
+The Unborn Lich	Ravenous Staff	0.1091	473	0,-2.31,-3.69,-2.06,40.38,35.76,147.2
+The Unleashed	Revered Vestments	0.119	27	0,-20.39,-41.74,-16.24,-27.5,-27.94
+The Unleashed	Runemastered Revered Vestments	1	1	0,0,0,0,-50
+The Vertex	Tribal Mask	10	30	0,-34.07,42.86,-21.98,48.35,9.89
+The Vile Knight	Runemastered Shielded Helm	2	1	0,0,-33.33
+The Vile Knight	Shielded Helm	0.06009	186	0,-1.81,-6.27,14.78,34.12,34.61
+The Wanderer	Leather Vest	79	2	0,15.38,43.59,76.92,92.31,912.8
+The Wanderer	Runemastered Leather Vest	60	1	0,18.18,445.4
+The Watcher in the Dark	Rotwood Oar	0.2239	71	0,-51,-49.68,-39.62,-28.12,-44.67,-46.97
+The Whispering Ice	Permafrost Staff	0.3388	63	0,-14.33,-25.92,-24.66,7.99,2.34,18.11
+The Wicked Quill	Withered Wand	0.05742	362	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Thief's Torment	Emerald Ring	0.0574	50	0,-1.05,2.47,45.52,39.67,33.64
+Threaded Light	Woven Focus	0.0587	257	0,-3.43,-6.27,14.78,34.12,31.5
+Thrillsteel	Spired Greathelm	0.5889	29	0,8,7.79,19.09,71,64.9
+Thunderfist	Utility Wraps	0.0587	58	0,37.46,-53.14,9.05,-32.94,-34.25
+Thunderstep	Runemastered Studded Boots	1.09	7	0,190,918.8,940,169.5,40.47
+Thunderstep	Studded Boots	0.7151	162	0,-32.78,-28.62,-29.36,-7.15,23.22
+Tidebreaker	Pointed Maul	0.2871	97	0,-28.17,-29.19,-27.99,3.22,-0.18,-4.33
+Tidebreaker	Runeforged Pointed Maul	4.25	4	0,102.2,69.57,52.17,-34.78,-53.08,-7.54
+Titanrot Cataphract	Maraketh Cuirass	0.05951	327	0,-1.81,-6.27,14.78,34.12,33.31
+Titanrot Cataphract	Runemastered Maraketh Cuirass	0.8112	6	0,5.41,23.36,57.09,64.72,33.62
+Torchoak Step	Reefsteel Greaves	0.05951	415	0,-1.81,-6.27,14.78,34.12,33.31
+Torchoak Step	Runemastered Reefsteel Greaves	0.02708	1	0,0.1,-1.19,-10.57
+Trampletoe	Trimmed Greaves	0.5283	83	0,63.64,-6.27,26.26,32.63,31.5
+Treefingers	Riveted Mitts	0.5951	88	0,35.12,105.5,79.02,71.03,22.3
+Treefingers	Runemastered Riveted Mitts	18	1	0,-50,350
+Trenchtimbre	Spiked Club	0.1723	119	0,-2.31,-3.69,-2.06,12.3,8.61,-21.93
+Trephina	Forge Maul	0.05742	155	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Twisted Empyrean	Aberrant Sledge	8	20	0,-18.42,-28.42,-37.89,-3.16,-7.37,-57.89
+Tyranny's Grip	Ironhead Spear	0.05742	537	0,-2.31,99.14,90.94,40.38,35.76,30.12
+Tyranny's Grip	Runeforged Ironhead Spear	0.6431	7	0,-36.45,-51.43,-66.04,-37.74,-53.78,-54.06
+Tyranny's Grip	Runemastered Ironhead Spear	1.2	2	0,-7.16,-3.87,-18.79,-8.88,108.2,-16.74
+Uhtred's Chalice	Transcendent Mana Flask	0.861	117	0,-28.16,-39.02,0,22.26,-13.9
+Umbilicus Immortalis	Rawhide Belt	0.0574	276	0,-1.05,2.47,57.95,39.67,33.64
+Undying Hate	Timeless Jewel	5	69	0,-31.03,3.45,3.45,3.45,72.41
+Unforeseen Consequences	Abyss Tablet	1.78	56	0,49.14,120.4,178.5,306.4,165.5
+Ungil's Harmony	Azure Amulet	0.0574	291	0,-1.05,2.47,57.95,39.67,33.64
+Valako's Roar	Topaz Charm	0.0574	257	0,5.19,2.14,57.95,43.77,33.64
+Valako's Vice	Plate Gauntlets	0.05951	209	0,-1.81,-6.27,14.78,34.12,33.31
+Veil of the Night	Martyr Crown	0.05951	21	0,-3.43,-6.27,14.78,34.12,33.31
+Veilpiercer	Amethyst Ring	0.0574	58	0,-6.2,14.1,75.89,47.76,-25.59
+Venopuncture	Iron Ring	0.0574	224	0,-1.05,2.47,57.95,39.67,33.64
+Ventor's Gamble	Gold Ring	0.0574	1521	0,97.9,104.9,215.9,458.7,33.64
+Vestige of Darkness	Tenebrous Crown	0.1202	127	0,-34.54,-68.76,-23.48,-10.59,-10.26
+Vigilant View	Emerald Ring	0.0574	43	0,-1.05,2.47,57.95,39.67,33.64
+Vile Communion	Lapis Amulet	0.0574	61	0,-1.05,2.47,57.95,39.67,33.64
+Viper's Pledge	Bloodletting Dagger	0.1148	88	0,-5.57,-6.9,63.23,87.17,35.76,-13.26
+Viper's Pledge	Runeforged Bloodletting Dagger	2	1	0
+Vis Mortis	Scholar's Raiment	0.06009	55	0,-1.81,-53.14,-42.61,-32.94,-32.69
+Visage of Ayah	Beaded Circlet	0.05951	196	0,-2.6,-6.18,13.87,33.04,32.24
+Visions of Paradise	Irradiated Tablet	3.86	35	0,-40,-40,-40,-36.49,-22.87
+Voices	Sapphire	800	1	0,99.8,33.2,60
+Voll's Protector	Plated Vestments	0.05951	56	0,-1.81,-6.27,14.78,34.12,33.31
+Voltaxic Rift	Fanatic Bow	0.2297	56	0,-18.59,-31.34,-32.89,-35.01,-37.15,-51.81
+Vow of Naoma	Runemastered Wayfarer Jacket	0.6249	3	0,0,-34.85,-51.83,-58.09,-37.51
+Vow of Naoma	Wayfarer Jacket	0.0587	200	0,96.37,-6.27,14.78,34.12,31.5
+Waistgate	Heavy Belt	0.0574	60	0,-1.05,2.47,57.95,39.67,33.64
+Wake of Destruction	Secured Leggings	0.1202	219	0,-1.81,-10.95,14.78,34.12,34.61
+Wandering Reliquary	Steel Plate	0.06009	180	0,-1.81,-6.27,14.78,34.12,34.61
+Wanderlust	Wrapped Sandals	0.0587	197	0,93.15,87.46,14.78,34.12,31.5
+Waveshaper	Tideseer Mantle	0.06009	353	0,-1.81,-6.27,14.78,34.12,34.61
+Whisper of the Brotherhood	Sapphire Ring	0.0574	224	0,-1.05,2.47,57.95,43.42,33.64
+Widow's Reign	Knight Armour	0.05951	60	0,-1.81,-6.27,14.78,34.12,33.31
+Widowhail	Crude Bow	0.05742	551	0,-2.31,-3.69,-2.06,40.38,35.76,30.12
+Window to Paradise	Barricade Tower Shield	0.05951	127	0,-2.6,-6.18,13.87,33.04,32.24
+Windripper	Greatbow	0.1723	52	0,-17.66,-31.21,-31.44,-39.84,-41.82,-44.24
+Windscream	Feathered Sandals	0.2976	88	0,-1.81,-9.2,35.45,7.29,33.31
+Wings of Caelyn	Runemastered Rusted Greathelm	0.3004	1	0,0.37
+Wings of Caelyn	Rusted Greathelm	0.06009	61	0,-1.81,-6.27,14.78,34.12,34.61
+Winter's Bite	Glass Shank	0.3445	153	0,-34.87,-35.8,-6.41,-36.65,-47.95
+Winter's Bite	Runeforged Glass Shank	2	1	0,-9.09
+Wondertrap	Runemastered Silk Slippers	0.8103	4	0,0,-71.73,-96.67,-96.64,-99.15
+Wondertrap	Silk Slippers	0.06009	168	0,-1.81,-6.27,14.78,34.12,34.61
+Wraeclast Besieged	Breach Tablet	0.05933	359	0,-2.13,-6.18,-5.69,28.31,31.84
+Wulfsbane	Painted Tower Shield	0.05951	201	0,-1.81,-6.27,14.78,34.12,33.31
+Xoph's Blood	Amber Amulet	6	56	0,2.86,0,0,0,-14.29
+Yoke of Suffering	Bloodstone Amulet	0.574	96	0,-16.7,0,-11.81,-32.92,-42.6
+Yriel's Fostering	Strider Vest	0.06009	31	0,35.8,41.83,73.69,103,103.7
+Zaida's Longevity	Ring	3.3	4	0,0,5.88,17.65,-11.76,-2.94
+Zalatl's Ire	Condemned Talisman	0.5168	72	0,-47.98,-49.28,-71.02,-50.99,-36.54,-30.71
+Zerphi's Genesis	Heavy Belt	0.0574	33	0,-1.05,-9.15,-85.42,39.67,33.64
+Zerphi's Serape	Reckoner Jacket	0.4701	94	0,100,0,-24.68,-13.19,-52.99
